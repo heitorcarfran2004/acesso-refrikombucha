@@ -1,0 +1,591 @@
+{
+  "id": "vinagre",
+  "titulo": "Vinagre de Kombucha: Nada Se Perde",
+  "intro": "Sabe aquela kombucha que passou do ponto e ficou azedinha demais para beber? Ela não vai para o ralo: vira um vinagre caseiro delicioso. Neste guia você aprende o passo a passo, sem segredo, e ainda ganha 25 receitas para usar na cozinha e na limpeza da casa.",
+  "antes": [
+    {
+      "icone": "🫙",
+      "titulo": "De kombucha a vinagre: o passo a passo",
+      "texto": "Use um pote de vidro de boca larga, bem lavado. Coloque a kombucha que passou do ponto junto com a panqueca (SCOBY) e um pouco do líquido de arranque. Cubra com um pano limpo ou papel-toalha preso com elástico, sem tampa, porque a fermentação precisa de ar. Deixe em lugar arejado, longe do sol e do fogão, em temperatura ambiente."
+    },
+    {
+      "icone": "⏳",
+      "titulo": "Quanto tempo demora",
+      "texto": "Conte de 30 a 60 dias. No calor fica pronto mais rápido; no frio, demora mais. Uma vez por semana, prove com uma colher limpa, sem mexer na panqueca. Se aparecer uma película nova por cima, fique tranquila: é a mãe do vinagre, sinal de que está tudo trabalhando direitinho."
+    },
+    {
+      "icone": "👅",
+      "titulo": "Como saber que está pronto",
+      "texto": "O gosto vai dizer: bem ácido, parecido com vinagre comum de mercado, sem doçura nenhuma. Se ainda sentir açúcar, deixe mais uns dias. Quem tiver fita de pH pode conferir: o vinagre pronto fica perto de 3 ou um pouco abaixo. O cheiro também muda, fica forte e avinagrado."
+    },
+    {
+      "icone": "🧺",
+      "titulo": "Coar, engarrafar e guardar",
+      "texto": "Coe o vinagre num pano limpo ou filtro de papel de café. Passe para garrafas de vidro limpas, com tampa, e etiquete com a data. O vinagre puro pode ficar no armário, longe da luz. Se formar outra película com o tempo, é normal: é só coar de novo. A panqueca pode começar um novo lote de vinagre."
+    },
+    {
+      "icone": "🌿",
+      "titulo": "Vinagres aromatizados",
+      "texto": "Num vidro com vinagre pronto, coloque ervas (alecrim, manjericão, tomilho), cascas de frutas, dentes de alho ou pimentas, tudo lavado e bem seco. Deixe de 1 a 2 semanas, prove e coe. Os aromatizados com alho, ervas frescas ou frutas vão para a geladeira e devem ser usados em até 1 mês."
+    },
+    {
+      "icone": "⚠️",
+      "titulo": "Cuidados importantes",
+      "texto": "Vinagre caseiro tem acidez que varia de um lote para outro, por isso não serve para conservas guardadas fora da geladeira: aqui, picles é só de geladeira. Nunca misture vinagre com água sanitária. Não use em mármore ou granito. Se aparecer mofo (bolinhas peludas, manchas verdes, pretas ou azuladas), jogue tudo fora, inclusive a panqueca."
+    }
+  ],
+  "secoes": [
+    {
+      "nome": "Molhos e vinagretes",
+      "icone": "🥗",
+      "receitas": [
+        {
+          "n": 1,
+          "nome": "Vinagrete de churrasco",
+          "icone": "🍅",
+          "rende": "1 tigela média (6 porções)",
+          "tempo": "15 min",
+          "ingredientes": [
+            "3 tomates maduros sem sementes, picadinhos",
+            "1 cebola média picadinha",
+            "1/2 pimentão verde picadinho",
+            "3 colheres (sopa) de vinagre de kombucha",
+            "2 colheres (sopa) de azeite",
+            "Sal e cheiro-verde a gosto"
+          ],
+          "passos": [
+            "Pique bem miudinho o tomate, a cebola e o pimentão.",
+            "Junte tudo numa tigela com o cheiro-verde.",
+            "Regue com o vinagre e o azeite e tempere com sal.",
+            "Deixe descansar 10 minutos na geladeira antes de servir."
+          ],
+          "dica": "Faça no mesmo dia e guarde na geladeira; o que sobrar, consuma em até 2 dias."
+        },
+        {
+          "n": 2,
+          "nome": "Molho de mel e mostarda",
+          "icone": "🍯",
+          "rende": "1 pote de 150 ml",
+          "tempo": "5 min",
+          "ingredientes": [
+            "3 colheres (sopa) de vinagre de kombucha",
+            "1 colher (sopa) de mostarda",
+            "1 colher (sopa) de mel",
+            "5 colheres (sopa) de azeite",
+            "1 pitada de sal"
+          ],
+          "passos": [
+            "Coloque todos os ingredientes num pote com tampa.",
+            "Feche bem e chacoalhe até o molho ficar cremoso.",
+            "Prove e acerte o sal ou o mel."
+          ],
+          "dica": "Fica ótimo em folhas verdes com maçã picada; guarde na geladeira por até 1 semana."
+        },
+        {
+          "n": 3,
+          "nome": "Molho de iogurte com ervas",
+          "icone": "🥛",
+          "rende": "1 pote de 200 ml",
+          "tempo": "10 min",
+          "ingredientes": [
+            "1 pote de iogurte natural (170 g)",
+            "1 colher (sopa) de vinagre de kombucha",
+            "1 colher (sopa) de azeite",
+            "1 dente de alho amassado",
+            "2 colheres (sopa) de salsinha e hortelã picadas",
+            "Sal a gosto"
+          ],
+          "passos": [
+            "Misture o iogurte com o vinagre e o azeite.",
+            "Acrescente o alho e as ervas picadas.",
+            "Tempere com sal e misture bem.",
+            "Leve à geladeira por 15 minutos antes de servir."
+          ],
+          "dica": "Use em salada de pepino, batata cozida ou com carne assada; dura 3 dias na geladeira."
+        },
+        {
+          "n": 4,
+          "nome": "Molho agridoce caseiro",
+          "icone": "🥢",
+          "rende": "1 pote de 250 ml",
+          "tempo": "15 min",
+          "ingredientes": [
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "4 colheres (sopa) de açúcar",
+            "3 colheres (sopa) de ketchup",
+            "1 colher (sopa) de shoyu",
+            "1 colher (sopa) de amido de milho dissolvido em 1/2 xícara de água"
+          ],
+          "passos": [
+            "Numa panela pequena, junte o vinagre, o açúcar, o ketchup e o shoyu.",
+            "Leve ao fogo baixo mexendo até o açúcar derreter.",
+            "Acrescente o amido dissolvido e mexa até engrossar.",
+            "Desligue, espere esfriar e passe para um pote de vidro."
+          ],
+          "dica": "Perfeito para frango empanado e rolinho primavera; guarde na geladeira por até 2 semanas."
+        },
+        {
+          "n": 5,
+          "nome": "Chimichurri caseiro",
+          "icone": "🌿",
+          "rende": "1 pote de 200 ml",
+          "tempo": "10 min",
+          "ingredientes": [
+            "1 xícara (chá) de salsinha picada",
+            "2 dentes de alho bem picadinhos",
+            "1 colher (sopa) de orégano seco",
+            "1/2 colher (chá) de pimenta calabresa",
+            "3 colheres (sopa) de vinagre de kombucha",
+            "1/2 xícara (chá) de azeite e sal a gosto"
+          ],
+          "passos": [
+            "Pique a salsinha e o alho bem miudinho.",
+            "Misture com o orégano, a calabresa e o sal.",
+            "Regue com o vinagre e depois com o azeite.",
+            "Deixe descansar 20 minutos para pegar sabor."
+          ],
+          "dica": "Por levar alho no azeite, guarde sempre na geladeira e consuma em até 5 dias."
+        },
+        {
+          "n": 6,
+          "nome": "Mostarda caseira em grãos",
+          "icone": "🟡",
+          "rende": "1 pote de 200 ml",
+          "tempo": "10 min + 2 dias de descanso",
+          "ingredientes": [
+            "1/2 xícara (chá) de sementes de mostarda",
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "3 colheres (sopa) de água filtrada",
+            "1 colher (sopa) de mel",
+            "1/2 colher (chá) de sal",
+            "1 colher (chá) de cúrcuma (opcional)"
+          ],
+          "passos": [
+            "Num pote de vidro, misture as sementes com o vinagre e a água.",
+            "Tampe e deixe na geladeira por 2 dias para as sementes incharem.",
+            "Junte o mel, o sal e a cúrcuma.",
+            "Bata rapidinho no liquidificador ou mixer, deixando alguns grãos inteiros."
+          ],
+          "dica": "Se ficar grossa demais, acrescente uma colherada de vinagre; dura 1 mês na geladeira."
+        },
+        {
+          "n": 7,
+          "nome": "Molho de pimenta de geladeira",
+          "icone": "🌶️",
+          "rende": "1 vidrinho de 150 ml",
+          "tempo": "15 min",
+          "ingredientes": [
+            "100 g de pimenta dedo-de-moça",
+            "2 dentes de alho",
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "1 colher (chá) de sal",
+            "1 colher (chá) de açúcar"
+          ],
+          "passos": [
+            "Use luvas, lave as pimentas e tire os cabinhos.",
+            "Bata no liquidificador com o alho, o vinagre, o sal e o açúcar.",
+            "Leve ao fogo baixo por 5 minutos, mexendo.",
+            "Espere esfriar e coloque num vidro limpo com tampa."
+          ],
+          "dica": "Para um molho mais suave, tire as sementes da pimenta; guarde na geladeira por até 1 mês."
+        },
+        {
+          "n": 8,
+          "nome": "Molho de laranja para salada",
+          "icone": "🍊",
+          "rende": "1 pote de 200 ml",
+          "tempo": "5 min",
+          "ingredientes": [
+            "Suco de 1 laranja",
+            "2 colheres (sopa) de vinagre de kombucha",
+            "4 colheres (sopa) de azeite",
+            "1 colher (chá) de mel",
+            "Sal e pimenta-do-reino a gosto"
+          ],
+          "passos": [
+            "Coloque tudo num pote com tampa.",
+            "Chacoalhe bem até misturar.",
+            "Prove e ajuste o sal e o mel."
+          ],
+          "dica": "Combina com rúcula, alface e cebola roxa; dura 4 dias na geladeira."
+        }
+      ]
+    },
+    {
+      "nome": "Marinadas e temperos",
+      "icone": "🍗",
+      "receitas": [
+        {
+          "n": 9,
+          "nome": "Marinada de frango com alho e ervas",
+          "icone": "🍗",
+          "rende": "Tempera 1 kg de frango",
+          "tempo": "10 min + 2 h na geladeira",
+          "ingredientes": [
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "4 dentes de alho amassados",
+            "2 colheres (sopa) de azeite",
+            "1 colher (sopa) de alecrim ou tomilho",
+            "1 colher (chá) de páprica",
+            "Sal a gosto"
+          ],
+          "passos": [
+            "Misture todos os ingredientes numa tigela.",
+            "Coloque o frango e vire os pedaços para pegar tempero por igual.",
+            "Cubra e deixe na geladeira de 2 a 6 horas.",
+            "Asse, grelhe ou frite como de costume e descarte a marinada que sobrou."
+          ],
+          "dica": "Não reaproveite a marinada crua que ficou em contato com o frango."
+        },
+        {
+          "n": 10,
+          "nome": "Lombo suíno com laranja",
+          "icone": "🐖",
+          "rende": "Tempera 1 kg de lombo",
+          "tempo": "10 min + 4 h na geladeira",
+          "ingredientes": [
+            "Suco de 2 laranjas",
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "3 dentes de alho amassados",
+            "1 cebola ralada",
+            "2 folhas de louro",
+            "Sal e pimenta-do-reino a gosto"
+          ],
+          "passos": [
+            "Faça furinhos no lombo com um garfo.",
+            "Misture o suco, o vinagre, o alho, a cebola e o sal.",
+            "Coloque o lombo num saco ou refratário com a marinada e o louro.",
+            "Deixe na geladeira de 4 horas até a noite toda, virando de vez em quando.",
+            "Asse coberto com papel-alumínio e retire no final para dourar."
+          ],
+          "dica": "Regue o lombo com o caldinho da assadeira enquanto assa para ficar suculento."
+        },
+        {
+          "n": 11,
+          "nome": "Marinada leve para peixe",
+          "icone": "🐟",
+          "rende": "Tempera 600 g de filé",
+          "tempo": "5 min + 20 min de descanso",
+          "ingredientes": [
+            "3 colheres (sopa) de vinagre de kombucha",
+            "2 colheres (sopa) de azeite",
+            "1 dente de alho amassado",
+            "1 colher (sopa) de salsinha ou coentro picado",
+            "Sal a gosto"
+          ],
+          "passos": [
+            "Misture o vinagre, o azeite, o alho, a erva e o sal.",
+            "Espalhe sobre os filés de peixe.",
+            "Deixe na geladeira por 20 a 30 minutos, não mais que isso.",
+            "Grelhe ou asse até o peixe ficar branquinho e soltando em lascas."
+          ],
+          "dica": "Peixe é delicado: marinada ácida por muito tempo deixa a carne esfarelando."
+        },
+        {
+          "n": 12,
+          "nome": "Tempero pronto de alho e cebola",
+          "icone": "🧄",
+          "rende": "1 pote de 300 ml",
+          "tempo": "15 min",
+          "ingredientes": [
+            "1 cabeça de alho descascada",
+            "2 cebolas médias",
+            "1 maço de cheiro-verde",
+            "3 colheres (sopa) de vinagre de kombucha",
+            "2 colheres (sopa) de óleo",
+            "1 colher (sopa) de sal"
+          ],
+          "passos": [
+            "Corte a cebola em pedaços e lave bem o cheiro-verde.",
+            "Bata tudo no liquidificador ou processador até virar uma pasta.",
+            "Coloque num pote de vidro limpo e bem fechado.",
+            "Use 1 colher para refogar arroz, feijão e carnes."
+          ],
+          "dica": "Guarde sempre na geladeira e use em até 7 dias; para durar mais, congele em forminhas de gelo."
+        },
+        {
+          "n": 13,
+          "nome": "Costelinha agridoce",
+          "icone": "🍖",
+          "rende": "Tempera 1,5 kg de costelinha",
+          "tempo": "15 min + 3 h na geladeira",
+          "ingredientes": [
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "3 colheres (sopa) de mel ou melado",
+            "3 colheres (sopa) de shoyu",
+            "3 dentes de alho amassados",
+            "1 colher (chá) de páprica defumada"
+          ],
+          "passos": [
+            "Misture o vinagre, o mel, o shoyu, o alho e a páprica.",
+            "Passe na costelinha e deixe na geladeira por 3 horas ou de um dia para o outro.",
+            "Asse coberta com papel-alumínio por 1 hora e meia em forno médio.",
+            "Tire o papel e deixe dourar por mais 20 minutos."
+          ],
+          "dica": "Pincele um pouco de mel por cima nos últimos minutos para ficar brilhante."
+        },
+        {
+          "n": 14,
+          "nome": "Legumes marinados para forno ou brasa",
+          "icone": "🫑",
+          "rende": "4 porções",
+          "tempo": "15 min + 30 min de descanso",
+          "ingredientes": [
+            "1 abobrinha em rodelas",
+            "1 berinjela em rodelas",
+            "1 pimentão em tiras",
+            "3 colheres (sopa) de vinagre de kombucha",
+            "4 colheres (sopa) de azeite",
+            "Orégano e sal a gosto"
+          ],
+          "passos": [
+            "Corte os legumes em pedaços parecidos.",
+            "Misture o vinagre, o azeite, o orégano e o sal.",
+            "Envolva os legumes na marinada e deixe 30 minutos.",
+            "Asse em forno alto ou na grelha até dourar."
+          ],
+          "dica": "Sirva como acompanhamento do churrasco ou dentro de um pão com queijo."
+        }
+      ]
+    },
+    {
+      "nome": "Picles de geladeira",
+      "icone": "🥒",
+      "receitas": [
+        {
+          "n": 15,
+          "nome": "Cebola roxa em conserva rápida",
+          "icone": "🧅",
+          "rende": "1 pote de 300 ml",
+          "tempo": "10 min + 1 h na geladeira",
+          "ingredientes": [
+            "2 cebolas roxas em rodelas finas",
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "1/2 xícara (chá) de água",
+            "1 colher (sopa) de açúcar",
+            "1 colher (chá) de sal"
+          ],
+          "passos": [
+            "Coloque a cebola fatiada num pote de vidro limpo.",
+            "Aqueça o vinagre, a água, o açúcar e o sal até dissolver.",
+            "Despeje sobre a cebola, espere esfriar e tampe.",
+            "Leve à geladeira por pelo menos 1 hora."
+          ],
+          "dica": "Fica rosinha e linda; guarde na geladeira e consuma em até 2 semanas."
+        },
+        {
+          "n": 16,
+          "nome": "Picles de pepino",
+          "icone": "🥒",
+          "rende": "1 pote de 500 ml",
+          "tempo": "15 min + 1 dia na geladeira",
+          "ingredientes": [
+            "2 pepinos japoneses em rodelas ou palitos",
+            "3/4 xícara (chá) de vinagre de kombucha",
+            "3/4 xícara (chá) de água",
+            "1 colher (sopa) de açúcar",
+            "1 colher (sopa) de sal",
+            "1 dente de alho e 1 colher (chá) de endro seco"
+          ],
+          "passos": [
+            "Arrume o pepino, o alho e o endro num pote de vidro limpo.",
+            "Aqueça o vinagre, a água, o açúcar e o sal até dissolver.",
+            "Despeje o líquido quente sobre o pepino até cobrir.",
+            "Espere esfriar, tampe e leve à geladeira por 1 dia antes de comer."
+          ],
+          "dica": "Mantenha sempre na geladeira e consuma em até 3 semanas."
+        },
+        {
+          "n": 17,
+          "nome": "Cenoura com gengibre",
+          "icone": "🥕",
+          "rende": "1 pote de 500 ml",
+          "tempo": "15 min + 1 dia na geladeira",
+          "ingredientes": [
+            "3 cenouras em palitos",
+            "1 pedaço de 3 cm de gengibre em fatias",
+            "3/4 xícara (chá) de vinagre de kombucha",
+            "3/4 xícara (chá) de água",
+            "1 colher (sopa) de açúcar",
+            "1 colher (chá) de sal"
+          ],
+          "passos": [
+            "Coloque a cenoura e o gengibre de pé num pote de vidro limpo.",
+            "Aqueça o vinagre, a água, o açúcar e o sal até dissolver.",
+            "Despeje sobre a cenoura, espere esfriar e tampe.",
+            "Deixe na geladeira por 1 dia antes de servir."
+          ],
+          "dica": "Ótimo petisco crocante; guarde na geladeira e consuma em até 3 semanas."
+        },
+        {
+          "n": 18,
+          "nome": "Pimenta biquinho em vinagre",
+          "icone": "🌶️",
+          "rende": "1 vidrinho de 250 ml",
+          "tempo": "15 min + 2 dias na geladeira",
+          "ingredientes": [
+            "150 g de pimenta biquinho",
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "1/4 xícara (chá) de água",
+            "2 colheres (sopa) de açúcar",
+            "1 colher (chá) de sal"
+          ],
+          "passos": [
+            "Lave as pimentas e tire os cabinhos.",
+            "Ferva as pimentas por 2 minutos em água, escorra e coloque no vidro.",
+            "Aqueça o vinagre, a água, o açúcar e o sal e despeje por cima.",
+            "Espere esfriar, tampe e deixe 2 dias na geladeira antes de comer."
+          ],
+          "dica": "Linda em tábua de frios; mantenha na geladeira e consuma em até 3 semanas."
+        },
+        {
+          "n": 19,
+          "nome": "Couve-flor dourada com cúrcuma",
+          "icone": "🥦",
+          "rende": "1 pote de 500 ml",
+          "tempo": "15 min + 1 dia na geladeira",
+          "ingredientes": [
+            "2 xícaras (chá) de buquês pequenos de couve-flor",
+            "3/4 xícara (chá) de vinagre de kombucha",
+            "3/4 xícara (chá) de água",
+            "1 colher (chá) de cúrcuma",
+            "1 colher (sopa) de açúcar",
+            "1 colher (chá) de sal"
+          ],
+          "passos": [
+            "Coloque os buquês de couve-flor num pote de vidro limpo.",
+            "Aqueça o vinagre, a água, a cúrcuma, o açúcar e o sal até dissolver.",
+            "Despeje sobre a couve-flor até cobrir bem.",
+            "Espere esfriar, tampe e leve à geladeira por 1 dia."
+          ],
+          "dica": "A cúrcuma mancha: use pote de vidro e colher de inox. Consuma em até 3 semanas."
+        },
+        {
+          "n": 20,
+          "nome": "Beterraba em conserva rápida",
+          "icone": "🟣",
+          "rende": "1 pote de 500 ml",
+          "tempo": "20 min + 1 dia na geladeira",
+          "ingredientes": [
+            "2 beterrabas cozidas e cortadas em fatias",
+            "1/2 cebola em rodelas finas",
+            "3/4 xícara (chá) de vinagre de kombucha",
+            "1/2 xícara (chá) de água",
+            "2 colheres (sopa) de açúcar",
+            "1 colher (chá) de sal"
+          ],
+          "passos": [
+            "Intercale as fatias de beterraba e cebola num pote de vidro limpo.",
+            "Aqueça o vinagre, a água, o açúcar e o sal até dissolver.",
+            "Despeje por cima, espere esfriar e tampe.",
+            "Deixe na geladeira por 1 dia para pegar gosto."
+          ],
+          "dica": "Acompanha bem arroz, feijão e carne; mantenha na geladeira e consuma em até 2 semanas."
+        }
+      ]
+    },
+    {
+      "nome": "Limpeza da casa",
+      "icone": "🧽",
+      "receitas": [
+        {
+          "n": 21,
+          "nome": "Limpa-vidros caseiro",
+          "icone": "🪟",
+          "rende": "1 borrifador de 500 ml",
+          "tempo": "5 min",
+          "ingredientes": [
+            "1 xícara (chá) de vinagre de kombucha bem coado",
+            "1 xícara (chá) de água",
+            "1 gota de detergente neutro",
+            "1 borrifador limpo"
+          ],
+          "passos": [
+            "Coe o vinagre num pano ou filtro de café para não ficar resíduo.",
+            "Coloque o vinagre, a água e o detergente no borrifador.",
+            "Borrife no vidro ou espelho e passe um pano de microfibra seco.",
+            "Finalize com folha de jornal ou pano seco para dar brilho."
+          ],
+          "dica": "Etiquete o borrifador e nunca misture com água sanitária nem outros produtos."
+        },
+        {
+          "n": 22,
+          "nome": "Tira-gordura de fogão e coifa",
+          "icone": "🍳",
+          "rende": "1 borrifador de 500 ml",
+          "tempo": "5 min",
+          "ingredientes": [
+            "1 xícara (chá) de vinagre de kombucha",
+            "1 xícara (chá) de água morna",
+            "1 colher (sopa) de detergente",
+            "1 borrifador limpo"
+          ],
+          "passos": [
+            "Misture tudo no borrifador e agite devagar.",
+            "Borrife na gordura e deixe agir por 5 minutos.",
+            "Esfregue com o lado macio da esponja.",
+            "Passe um pano úmido para tirar o produto e seque."
+          ],
+          "dica": "Não use em mármore, granito ou pedra natural, porque o ácido mancha a superfície."
+        },
+        {
+          "n": 23,
+          "nome": "Amaciante caseiro de roupas",
+          "icone": "👕",
+          "rende": "1 lavagem",
+          "tempo": "2 min",
+          "ingredientes": [
+            "1/2 xícara (chá) de vinagre de kombucha bem coado",
+            "5 gotas de óleo essencial de lavanda (opcional)",
+            "1 pano ou filtro de papel de café para coar"
+          ],
+          "passos": [
+            "Coe bem o vinagre para não ficar nenhum pedacinho.",
+            "Misture as gotas de óleo essencial, se quiser perfume.",
+            "Coloque no compartimento de amaciante da máquina.",
+            "Lave normalmente: o cheiro de vinagre some na secagem."
+          ],
+          "dica": "Nunca coloque junto com água sanitária na mesma lavagem."
+        },
+        {
+          "n": 24,
+          "nome": "Chaleira e garrafa térmica sem calcário",
+          "icone": "🫖",
+          "rende": "1 limpeza",
+          "tempo": "5 min + 1 h de molho",
+          "ingredientes": [
+            "1 xícara (chá) de vinagre de kombucha",
+            "1 xícara (chá) de água",
+            "1 escova macia ou esponja"
+          ],
+          "passos": [
+            "Coloque o vinagre e a água na chaleira e deixe ferver uma vez.",
+            "Desligue e deixe a mistura agir por 1 hora.",
+            "Jogue fora e esfregue as manchas brancas com escova macia.",
+            "Enxágue bem, ferva água limpa uma vez e descarte essa água."
+          ],
+          "dica": "Na garrafa térmica, use a mistura morna, sem ferver dentro dela, e enxágue várias vezes."
+        },
+        {
+          "n": 25,
+          "nome": "Micro-ondas limpo no vapor",
+          "icone": "♨️",
+          "rende": "1 limpeza",
+          "tempo": "10 min",
+          "ingredientes": [
+            "1/2 xícara (chá) de vinagre de kombucha",
+            "1 xícara (chá) de água",
+            "1 tigela própria para micro-ondas"
+          ],
+          "passos": [
+            "Coloque o vinagre e a água na tigela.",
+            "Aqueça por 3 a 5 minutos, até soltar bastante vapor.",
+            "Deixe a porta fechada mais 5 minutos.",
+            "Retire a tigela com pano de prato, pois estará quente, e passe um pano úmido por dentro."
+          ],
+          "dica": "A sujeira grudada amolece com o vapor e sai sem esfregar muito."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "id": "xarope",
+  "titulo": "50 Xaropes de Fruta Caseiros",
+  "intro": "Seja bem-vinda e bem-vindo! Aqui estão 50 xaropes feitos com fruta de verdade, que você prepara numa panela só e guarda na geladeira. Uma colher na água com gás e o refri sai na hora, do seu jeito, e ainda dá sabor novo ao seu refri de kombucha.",
+  "antes": [
+    {
+      "icone": "🍯",
+      "titulo": "A regra de ouro",
+      "texto": "Quase todo xarope segue a mesma conta: fruta (ou suco), açúcar e um pouco de água. Na maioria das receitas é 1 parte de suco para 1 parte de açúcar. Ferveu, dissolveu, coou, guardou. Depois que você pega o jeito, dá para inventar os seus com a fruta da estação."
+    },
+    {
+      "icone": "🥄",
+      "titulo": "O ponto certo",
+      "texto": "Xarope não é calda de pudim: ele deve ficar com textura de suco grosso, que escorre fácil da colher. Ferva em fogo baixo só o tempo da receita. Passou do ponto e engrossou demais? Junte umas colheres de água quente e mexa. Ficou ralo? Volte ao fogo por mais 3 minutos."
+    },
+    {
+      "icone": "🫙",
+      "titulo": "Vidro esterilizado e validade",
+      "texto": "Ferva o vidro e a tampa por 10 minutos e deixe secar de boca para baixo num pano limpo. Encha com o xarope ainda morno, tampe e, depois de frio, leve à geladeira. Dura de 2 a 3 semanas; com ácido cítrico, até 4. Use sempre colher limpa e seca. Mofo, bolhas ou cheiro de fermentado: jogue fora."
+    },
+    {
+      "icone": "🥤",
+      "titulo": "A medida no copo",
+      "texto": "A conta base é 2 colheres (sopa), cerca de 30 ml, para 1 copo de 200 ml de água com gás bem gelada. Coloque o xarope primeiro, depois o gelo e por último a água com gás, devagar, para não perder o gás. Mexa uma vez só. Prove e ajuste ao seu gosto."
+    },
+    {
+      "icone": "🍵",
+      "titulo": "Na kombucha, sucos e drinks",
+      "texto": "Na segunda fermentação, use 2 a 3 colheres (sopa) de xarope por garrafa de 500 ml de kombucha: dá sabor e ajuda a formar gás. Deixe um espaço no gargalo e abra com cuidado. Também vai bem em suco, chá gelado, água sem gás, picolé e drinks sem álcool."
+    },
+    {
+      "icone": "🌱",
+      "titulo": "Versão com menos açúcar",
+      "texto": "Dá para usar metade do açúcar da receita. O sabor fica mais de fruta, mas o xarope dura menos: de 7 a 10 dias na geladeira. Outra saída é congelar em forminha de gelo e usar 2 cubinhos por copo. Adoçante culinário funciona no copo, mas não serve para a kombucha fermentar."
+    }
+  ],
+  "secoes": [
+    {
+      "nome": "Cítricos",
+      "icone": "🍋",
+      "receitas": [
+        {
+          "n": 1,
+          "nome": "Xarope de Limão-Taiti",
+          "icone": "🍋",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "20 min",
+          "ingredientes": [
+            "6 limões-taiti grandes (≈ 200 ml de suco)",
+            "Raspas da casca de 2 limões (só a parte verde)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Leve a água, o açúcar e as raspas ao fogo médio e mexa até o açúcar dissolver.",
+            "Deixe ferver por 5 minutos, sem mexer, e desligue.",
+            "Espere amornar e junte o suco de limão e o ácido cítrico.",
+            "Coe e envase no vidro esterilizado ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás bem gelada, com gelo e uma rodela de limão.",
+          "dica": "Não ferva o suco de limão: ele amarga e perde o perfume."
+        },
+        {
+          "n": 2,
+          "nome": "Xarope de Limão com Gengibre",
+          "icone": "🫚",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "Suco de 5 limões (≈ 170 ml)",
+            "1 pedaço de gengibre de 6 cm, descascado e fatiado fino",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 e 1/4 xícara (chá) de água (300 ml)",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Ferva a água com o gengibre por 10 minutos em fogo baixo, com a panela tampada.",
+            "Junte o açúcar e mexa até dissolver; deixe mais 3 minutos.",
+            "Desligue, espere amornar e acrescente o suco de limão e o ácido cítrico.",
+            "Coe apertando bem o gengibre e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; fica ótimo também com chá gelado.",
+          "dica": "Quer mais ardidinho? Rale o gengibre em vez de fatiar."
+        },
+        {
+          "n": 3,
+          "nome": "Xarope de Laranja com Canela",
+          "icone": "🍊",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Suco de 6 laranjas-pera (≈ 400 ml)",
+            "Casca de 1 laranja em tiras, sem a parte branca",
+            "2 paus de canela",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Leve o suco, o açúcar, a casca e a canela ao fogo médio.",
+            "Quando ferver, abaixe o fogo e deixe 12 minutos, até engrossar um pouco.",
+            "Desligue, junte o ácido cítrico e deixe a canela descansar mais 15 minutos.",
+            "Coe e envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; com gelo e uma fatia de laranja vira refri de laranja na hora.",
+          "dica": "Laranja muito doce pede o ácido cítrico, senão o refri fica sem graça."
+        },
+        {
+          "n": 4,
+          "nome": "Xarope de Tangerina (Mexerica)",
+          "icone": "🟠",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Suco de 10 tangerinas, coado (≈ 450 ml)",
+            "Raspas de 2 tangerinas",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "Suco de 1 limão",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Misture o suco de tangerina, as raspas e o açúcar numa panela.",
+            "Ferva em fogo baixo por 10 a 12 minutos, tirando a espuma que subir.",
+            "Desligue e junte o suco de limão e o ácido cítrico.",
+            "Coe numa peneira fina e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; lembra a soda de tangerina de antigamente.",
+          "dica": "Use ponkan ou murcote bem maduras, que dão mais cor e perfume."
+        },
+        {
+          "n": 5,
+          "nome": "Xarope de Limão-Siciliano",
+          "icone": "🍋",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "Suco de 4 limões-sicilianos (≈ 180 ml)",
+            "Raspas da casca de 2 limões-sicilianos",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)"
+          ],
+          "passos": [
+            "Esfregue as raspas no açúcar com os dedos, até o açúcar ficar perfumado.",
+            "Leve ao fogo com a água e ferva por 5 minutos.",
+            "Desligue, espere amornar e junte o suco.",
+            "Coe e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás e muito gelo; vira uma limonada italiana.",
+          "dica": "Esfregar as raspas no açúcar solta o óleo da casca e dobra o perfume."
+        },
+        {
+          "n": 6,
+          "nome": "Xarope de Mel com Limão",
+          "icone": "🍯",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "15 min",
+          "ingredientes": [
+            "1 xícara (chá) de mel (≈ 340 g)",
+            "1/2 xícara (chá) de água morna (120 ml)",
+            "Suco de 4 limões (≈ 140 ml)",
+            "Raspas de 1 limão"
+          ],
+          "passos": [
+            "Misture o mel com a água morna até ficar líquido; não precisa ferver.",
+            "Junte o suco e as raspas e mexa bem.",
+            "Deixe 30 minutos para pegar o perfume e coe.",
+            "Envase e leve logo à geladeira."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; com uma folhinha de hortelã fica uma delícia.",
+          "dica": "Como não vai ao fogo, dura menos: use em até 2 semanas."
+        },
+        {
+          "n": 7,
+          "nome": "Xarope de Limão com Hortelã (estilo mojito)",
+          "icone": "🌿",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Suco de 5 limões-taiti (≈ 170 ml)",
+            "1 xícara (chá) de folhas de hortelã",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar por 5 minutos e desligue.",
+            "Jogue as folhas de hortelã, tampe e deixe em infusão por 20 minutos.",
+            "Junte o suco de limão e mexa.",
+            "Coe apertando as folhas e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás, gelo e rodelas de limão: é um mojito sem álcool.",
+          "dica": "Hortelã não pode ferver junto, senão o xarope fica com gosto de mato cozido."
+        },
+        {
+          "n": 8,
+          "nome": "Xarope de Toranja Rosada",
+          "icone": "🍊",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Suco de 2 toranjas (grapefruit) rosadas (≈ 400 ml)",
+            "Raspas de 1 toranja",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 pitada de sal"
+          ],
+          "passos": [
+            "Leve o suco, as raspas, o açúcar e o sal ao fogo médio.",
+            "Quando ferver, abaixe o fogo e cozinhe por 10 minutos.",
+            "Desligue e deixe esfriar com as raspas.",
+            "Coe e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; fica amarguinho e refrescante, estilo soda italiana.",
+          "dica": "A pitada de sal segura o amargor natural da fruta."
+        },
+        {
+          "n": 9,
+          "nome": "Xarope de Lima-da-Pérsia",
+          "icone": "🟢",
+          "rende": "550 ml (≈ 12 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "Suco de 6 limas-da-pérsia (≈ 350 ml)",
+            "Raspas de 1 lima",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1 limão-taiti",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Ferva o suco de lima com o açúcar e as raspas por 8 minutos, em fogo baixo.",
+            "Desligue e junte o suco de limão e o ácido cítrico.",
+            "Espere esfriar e coe.",
+            "Envase no vidro esterilizado."
+          ],
+          "comoUsar": "3 colheres (sopa) em 200 ml de água com gás; sabor bem suave, bom para quem não gosta de azedinho.",
+          "dica": "A lima é pouco ácida, por isso aqui o ácido cítrico faz diferença no sabor e na validade."
+        },
+        {
+          "n": 10,
+          "nome": "Xarope de Três Cítricos",
+          "icone": "🍹",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Suco de 3 laranjas (≈ 200 ml)",
+            "Suco de 3 limões (≈ 100 ml)",
+            "Suco de 3 tangerinas (≈ 150 ml)",
+            "Raspas de 1 laranja e de 1 limão",
+            "2 xícaras (chá) de açúcar (400 g)"
+          ],
+          "passos": [
+            "Misture os sucos, as raspas e o açúcar numa panela.",
+            "Ferva em fogo baixo por 10 minutos, tirando a espuma.",
+            "Desligue, espere amornar e coe.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; é aquele refri de frutas cítricas que todo mundo gosta.",
+          "dica": "Bom jeito de aproveitar as frutas que sobraram na fruteira."
+        }
+      ]
+    },
+    {
+      "nome": "Frutas vermelhas",
+      "icone": "🍓",
+      "receitas": [
+        {
+          "n": 11,
+          "nome": "Xarope de Morango",
+          "icone": "🍓",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "500 g de morangos sem o cabinho, picados",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1/2 xícara (chá) de água (120 ml)",
+            "Suco de 1 limão",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Junte os morangos, o açúcar e a água numa panela e deixe 15 minutos soltando caldo.",
+            "Leve ao fogo baixo e cozinhe por 10 minutos, amassando de leve com a colher.",
+            "Desligue e junte o limão e o ácido cítrico.",
+            "Coe sem espremer muito, para ficar limpinho, e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; com gelo, vira soda de morango.",
+          "dica": "A polpa que sobra na peneira vira geleia rápida para o pão."
+        },
+        {
+          "n": 12,
+          "nome": "Xarope de Morango com Manjericão",
+          "icone": "🌱",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "400 g de morangos picados",
+            "10 folhas grandes de manjericão",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1/2 xícara (chá) de água (120 ml)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Cozinhe os morangos com o açúcar e a água por 10 minutos em fogo baixo.",
+            "Desligue, jogue o manjericão, tampe e deixe 15 minutos.",
+            "Junte o limão e coe.",
+            "Envase e guarde na geladeira."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás, com uma folha de manjericão para enfeitar.",
+          "dica": "Manjericão só entra com o fogo desligado, para não escurecer."
+        },
+        {
+          "n": 13,
+          "nome": "Xarope de Framboesa",
+          "icone": "🔴",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "300 g de framboesas (podem ser congeladas)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "3/4 xícara (chá) de água (180 ml)",
+            "Suco de 1/2 limão"
+          ],
+          "passos": [
+            "Leve as framboesas, o açúcar e a água ao fogo médio.",
+            "Quando ferver, abaixe e cozinhe por 8 minutos, amassando as frutinhas.",
+            "Desligue, junte o limão e coe numa peneira fina para tirar as sementes.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; fica rosado e lindo no copo.",
+          "dica": "A framboesa congelada do mercado sai bem mais barata e dá o mesmo sabor."
+        },
+        {
+          "n": 14,
+          "nome": "Xarope de Amora",
+          "icone": "🟣",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "400 g de amoras (do pé ou congeladas)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "Suco de 1 limão",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Cozinhe as amoras com a água por 10 minutos em fogo baixo, amassando.",
+            "Coe apertando bem e volte o caldo à panela.",
+            "Junte o açúcar e ferva por mais 8 minutos.",
+            "Desligue, junte o limão e o ácido cítrico e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; cor roxa bem escura e sabor de quintal.",
+          "dica": "Amora mancha: use colher de pau velha e avental."
+        },
+        {
+          "n": 15,
+          "nome": "Xarope de Mirtilo (Blueberry)",
+          "icone": "🫐",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "250 g de mirtilos (frescos ou congelados)",
+            "1 e 1/4 xícara (chá) de açúcar (250 g)",
+            "3/4 xícara (chá) de água (180 ml)",
+            "Raspas e suco de 1 limão-siciliano"
+          ],
+          "passos": [
+            "Leve os mirtilos, o açúcar, a água e as raspas ao fogo médio.",
+            "Quando ferver, abaixe e cozinhe 10 minutos, estourando as frutinhas com a colher.",
+            "Desligue e junte o suco de limão.",
+            "Coe numa peneira fina e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; também fica ótimo em limonada.",
+          "dica": "Mirtilo combina muito com limão-siciliano; não pule as raspas."
+        },
+        {
+          "n": 16,
+          "nome": "Xarope de Mix de Frutas Vermelhas",
+          "icone": "🧺",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "500 g de mix de frutas vermelhas congeladas",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "Suco de 1 limão",
+            "1 colher (chá) de essência de baunilha (opcional)"
+          ],
+          "passos": [
+            "Leve as frutas, o açúcar e a água ao fogo médio, sem descongelar antes.",
+            "Quando ferver, abaixe e cozinhe por 12 minutos, amassando.",
+            "Desligue, junte o limão e a baunilha.",
+            "Coe numa peneira fina e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás e gelo; é o sabor que mais agrada a família toda.",
+          "dica": "O pacote de mix congelado é o caminho mais barato para essa receita."
+        },
+        {
+          "n": 17,
+          "nome": "Xarope de Jabuticaba",
+          "icone": "⚫",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "40 min",
+          "ingredientes": [
+            "500 g de jabuticabas lavadas",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Aperte as jabuticabas com a mão para estourar as cascas.",
+            "Cozinhe com a água por 15 minutos em fogo baixo, até a água ficar roxa.",
+            "Coe apertando bem e volte o caldo ao fogo com o açúcar por 8 minutos.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; tem gosto de pé de jabuticaba da casa da vó.",
+          "dica": "A cor vem da casca, então cozinhe a fruta inteira, com casca e tudo."
+        },
+        {
+          "n": 18,
+          "nome": "Xarope de Uva",
+          "icone": "🍇",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "500 g de uva roxa (Isabel ou Niágara), sem os cabinhos",
+            "1/2 xícara (chá) de água (120 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Amasse as uvas na panela com um amassador de batata.",
+            "Junte a água e cozinhe por 10 minutos em fogo baixo.",
+            "Coe apertando bem e volte o caldo ao fogo com o açúcar por 8 minutos.",
+            "Desligue, junte o ácido cítrico e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; sai aquele refri de uva roxinho.",
+          "dica": "Uva Isabel dá o sabor mais parecido com o refri de uva do mercado."
+        },
+        {
+          "n": 19,
+          "nome": "Xarope de Pitanga",
+          "icone": "🧡",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "400 g de pitangas maduras, sem caroço",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1/2 limão"
+          ],
+          "passos": [
+            "Bata as pitangas com a água no liquidificador e coe.",
+            "Leve o suco ao fogo com o açúcar e cozinhe 10 minutos em fogo baixo.",
+            "Tire a espuma, desligue e junte o limão.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; sabor que só quem tem pé de pitanga conhece.",
+          "dica": "Pitanga vermelho-escura é mais doce; as alaranjadas deixam o xarope mais resinoso."
+        },
+        {
+          "n": 20,
+          "nome": "Xarope de Romã",
+          "icone": "❤️",
+          "rende": "400 ml (≈ 13 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "Sementes de 2 romãs grandes (≈ 2 xícaras)",
+            "1/2 xícara (chá) de água (120 ml)",
+            "1 e 1/4 xícara (chá) de açúcar (250 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Bata as sementes no liquidificador no pulsar, só 3 ou 4 vezes, para não quebrar os caroços.",
+            "Coe apertando bem; dá cerca de 1 xícara de suco.",
+            "Ferva o suco com a água e o açúcar por 8 minutos em fogo baixo.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; cor de vinho e sabor azedinho.",
+          "dica": "Para soltar as sementes, corte a romã ao meio e bata na casca com uma colher de pau."
+        }
+      ]
+    },
+    {
+      "nome": "Tropicais",
+      "icone": "🍍",
+      "receitas": [
+        {
+          "n": 21,
+          "nome": "Xarope de Abacaxi com Hortelã",
+          "icone": "🍍",
+          "rende": "700 ml (≈ 23 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "1/2 abacaxi pérola maduro, picado (≈ 600 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de folhas de hortelã",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Bata o abacaxi com a água no liquidificador e coe.",
+            "Leve o suco ao fogo com o açúcar e cozinhe 10 minutos, tirando a espuma.",
+            "Desligue, jogue a hortelã, tampe e deixe 15 minutos.",
+            "Junte o ácido cítrico, coe de novo e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás e gelo; é o refri do verão.",
+          "dica": "Bata também o miolo duro do abacaxi: ele tem muito sabor."
+        },
+        {
+          "n": 22,
+          "nome": "Xarope de Maracujá",
+          "icone": "💛",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "Polpa de 4 maracujás azedos grandes (≈ 1 xícara)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)"
+          ],
+          "passos": [
+            "Bata a polpa no liquidificador no pulsar, só para soltar as sementes, e coe.",
+            "Ferva a água com o açúcar por 5 minutos.",
+            "Junte o suco de maracujá e cozinhe mais 5 minutos em fogo baixo.",
+            "Desligue e envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; fica azedinho na medida.",
+          "dica": "Maracujá já é bem ácido, então aqui o ácido cítrico nem precisa."
+        },
+        {
+          "n": 23,
+          "nome": "Xarope de Manga",
+          "icone": "🥭",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "2 mangas palmer ou tommy maduras (≈ 500 g de polpa)",
+            "1 e 1/4 xícara (chá) de água (300 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 2 limões"
+          ],
+          "passos": [
+            "Bata a polpa com a água no liquidificador até ficar lisa.",
+            "Leve ao fogo com o açúcar e cozinhe 10 minutos em fogo baixo, mexendo para não grudar.",
+            "Desligue e junte o suco de limão.",
+            "Passe na peneira e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; agite o vidro antes, porque a polpa assenta.",
+          "dica": "Esse xarope sai mais encorpado; se quiser mais fininho, coe num pano de prato limpo."
+        },
+        {
+          "n": 24,
+          "nome": "Xarope de Caju",
+          "icone": "🌰",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "5 cajus maduros (≈ 500 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Tire a castanha, pique os cajus e bata com a água no liquidificador.",
+            "Coe numa peneira fina, apertando bem.",
+            "Ferva o suco com o açúcar por 10 minutos em fogo baixo, tirando a espuma.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; lembra a cajuína do Piauí.",
+          "dica": "Fora da época, use 400 g de polpa de caju congelada no lugar da fruta."
+        },
+        {
+          "n": 25,
+          "nome": "Xarope de Cajá",
+          "icone": "🌞",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "400 g de polpa de cajá (fresca ou congelada)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)"
+          ],
+          "passos": [
+            "Descongele a polpa, se for o caso, e misture com a água.",
+            "Leve ao fogo com o açúcar e cozinhe 10 minutos em fogo baixo.",
+            "Desligue e passe na peneira fina.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; sabor azedinho e muito perfumado.",
+          "dica": "Cajá e taperebá são a mesma fruta; no Norte você acha com esse nome."
+        },
+        {
+          "n": 26,
+          "nome": "Xarope de Acerola",
+          "icone": "🍒",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "400 g de acerolas (ou 4 pacotes de polpa de 100 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "2 xícaras (chá) de açúcar (400 g)"
+          ],
+          "passos": [
+            "Bata as acerolas com a água no liquidificador e coe.",
+            "Leve o suco ao fogo com o açúcar e cozinhe 8 minutos em fogo baixo.",
+            "Tire a espuma, desligue e espere amornar.",
+            "Envase no vidro esterilizado."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; com uma raspinha de laranja fica ainda melhor.",
+          "dica": "Acerola escurece com a luz: guarde o vidro no fundo da geladeira."
+        },
+        {
+          "n": 27,
+          "nome": "Xarope de Goiaba",
+          "icone": "🩷",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "4 goiabas vermelhas maduras (≈ 500 g)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Corte as goiabas e bata com a água no liquidificador.",
+            "Coe numa peneira fina para tirar as sementes.",
+            "Cozinhe com o açúcar por 10 minutos em fogo baixo, mexendo.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; agite o vidro antes de usar.",
+          "dica": "Dois cravinhos no cozimento deixam com gostinho de goiabada cascão."
+        },
+        {
+          "n": 28,
+          "nome": "Xarope de Tamarindo",
+          "icone": "🟤",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "45 min",
+          "ingredientes": [
+            "200 g de tamarindo com casca (ou 150 g de polpa em bloco)",
+            "2 xícaras (chá) de água quente (480 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1 pitada de sal"
+          ],
+          "passos": [
+            "Descasque o tamarindo e deixe de molho na água quente por 30 minutos.",
+            "Amasse com as mãos para soltar a polpa dos caroços e coe apertando bem.",
+            "Leve o caldo ao fogo com o açúcar e o sal por 10 minutos.",
+            "Desligue e envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; azedinho de um jeito diferente de tudo.",
+          "dica": "Fica muito bom com uma lasquinha de gengibre no cozimento."
+        },
+        {
+          "n": 29,
+          "nome": "Xarope de Melancia",
+          "icone": "🍉",
+          "rende": "550 ml (≈ 12 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "1 kg de melancia sem casca (≈ 4 xícaras picada)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 2 limões",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Bata a melancia no liquidificador, sem água, e coe.",
+            "Ferva o suco com o açúcar em fogo médio por 15 minutos, até reduzir mais ou menos à metade.",
+            "Desligue e junte o limão e o ácido cítrico.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "3 colheres (sopa) por copo de 200 ml de água com gás e uma folhinha de hortelã.",
+          "dica": "Melancia tem sabor delicado; reduza bem para ele não sumir no copo."
+        },
+        {
+          "n": 30,
+          "nome": "Xarope de Kiwi com Limão",
+          "icone": "🥝",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "5 kiwis maduros descascados",
+            "3/4 xícara (chá) de água (180 ml)",
+            "1 e 1/4 xícara (chá) de açúcar (250 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Bata os kiwis com a água no liquidificador, no pulsar, para não triturar as sementinhas.",
+            "Coe numa peneira fina.",
+            "Cozinhe com o açúcar por 8 minutos em fogo baixo.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; cor verdinha e sabor azedinho.",
+          "dica": "Kiwi muito cozido perde a cor verde: não passe do tempo."
+        }
+      ]
+    },
+    {
+      "nome": "Ervas e flores",
+      "icone": "🌺",
+      "receitas": [
+        {
+          "n": 31,
+          "nome": "Xarope de Hibisco",
+          "icone": "🌺",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "1/2 xícara (chá) de flor de hibisco seca (≈ 15 g)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "Suco de 1 limão",
+            "1 pau de canela (opcional)"
+          ],
+          "passos": [
+            "Ferva a água, desligue e jogue o hibisco e a canela; tampe por 10 minutos.",
+            "Coe e volte o chá ao fogo com o açúcar.",
+            "Ferva por 5 minutos, desligue e junte o limão.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; cor de rubi e gosto parecido com cranberry.",
+          "dica": "Não deixe o hibisco mais de 10 minutos na água, senão o xarope amarga."
+        },
+        {
+          "n": 32,
+          "nome": "Xarope de Capim-Santo",
+          "icone": "🌾",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "1 maço de capim-santo (≈ 10 folhas compridas), lavado e cortado",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Ferva a água com o capim-santo picado por 5 minutos e desligue.",
+            "Tampe e deixe 15 minutos em infusão.",
+            "Coe, junte o açúcar e ferva por mais 5 minutos.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás e gelo; perfuma o copo inteiro.",
+          "dica": "Também é chamado de capim-cidreira ou capim-limão; qualquer um serve."
+        },
+        {
+          "n": 33,
+          "nome": "Xarope de Lavanda",
+          "icone": "💜",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "1 colher (sopa) de flores de lavanda secas, próprias para culinária",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1 limão-siciliano"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar por 5 minutos.",
+            "Desligue, jogue a lavanda e tampe por 15 minutos.",
+            "Coe numa peneira fina e junte o suco de limão.",
+            "Envase."
+          ],
+          "comoUsar": "1 a 2 colheres (sopa) por copo de 200 ml de água com gás; com rodela de limão-siciliano vira limonada de lavanda.",
+          "dica": "Compre lavanda culinária em loja de produtos naturais; a de sachê perfumado não serve."
+        },
+        {
+          "n": 34,
+          "nome": "Xarope de Pétalas de Rosa",
+          "icone": "🌹",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "1 xícara (chá) de pétalas de rosa secas culinárias (ou 2 xícaras frescas, sem veneno)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1/2 limão"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar por 5 minutos.",
+            "Desligue, junte as pétalas, tampe e deixe 20 minutos.",
+            "Coe e junte o limão: a cor fica rosada na hora.",
+            "Envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; combina com morango e framboesa.",
+          "dica": "Nunca use rosa de floricultura, que recebe produto químico; só pétalas culinárias ou do seu jardim sem veneno."
+        },
+        {
+          "n": 35,
+          "nome": "Xarope de Alecrim com Limão-Siciliano",
+          "icone": "🪴",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "3 ramos de alecrim fresco",
+            "Raspas e suco de 2 limões-sicilianos",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 xícara (chá) de água (240 ml)"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar e as raspas por 5 minutos.",
+            "Desligue, junte o alecrim, tampe e deixe 15 minutos.",
+            "Tire o alecrim e junte o suco de limão.",
+            "Coe e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás e um raminho de alecrim no copo; parece drink de restaurante.",
+          "dica": "Bata de leve os ramos de alecrim na mão antes, para soltar o aroma."
+        },
+        {
+          "n": 36,
+          "nome": "Xarope de Camomila com Maçã",
+          "icone": "🌼",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "2 colheres (sopa) de camomila seca (ou 4 sachês)",
+            "1 maçã fuji picada com casca",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "Suco de 1/2 limão"
+          ],
+          "passos": [
+            "Cozinhe a maçã na água por 10 minutos em fogo baixo.",
+            "Desligue, junte a camomila, tampe e deixe 10 minutos.",
+            "Coe, volte ao fogo com o açúcar e ferva por 5 minutos.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; sabor suave e floral, combina com fim de tarde.",
+          "dica": "Dá para trocar 1/2 xícara do açúcar por mel, colocado já com o fogo desligado."
+        },
+        {
+          "n": 37,
+          "nome": "Xarope de Hortelã",
+          "icone": "🍃",
+          "rende": "550 ml (≈ 18 copos)",
+          "tempo": "20 min",
+          "ingredientes": [
+            "2 xícaras (chá) de folhas de hortelã (≈ 1 maço grande)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1 colher (chá) rasa de ácido cítrico (opcional)"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar por 5 minutos e deixe amornar uns 5 minutos.",
+            "Bata a calda morna com as folhas no liquidificador por 30 segundos.",
+            "Coe num pano limpo ou numa peneira bem fina.",
+            "Junte o ácido cítrico e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; também vai bem num suco de abacaxi.",
+          "dica": "Bater com a calda morna, e não fervendo, é o que mantém o xarope verdinho."
+        },
+        {
+          "n": 38,
+          "nome": "Xarope de Pêssego com Manjericão",
+          "icone": "🍑",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "4 pêssegos maduros picados, com casca",
+            "1 xícara (chá) de água (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "8 folhas de manjericão",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Cozinhe os pêssegos com a água e o açúcar por 12 minutos em fogo baixo, amassando.",
+            "Desligue, junte o manjericão, tampe e deixe 15 minutos.",
+            "Junte o limão e coe apertando bem.",
+            "Envase ainda morno."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; parece chá gelado de pêssego com gás.",
+          "dica": "Com pêssego em calda (1 lata escorrida), use 1/2 xícara a menos de açúcar."
+        },
+        {
+          "n": 39,
+          "nome": "Xarope de Especiarias (quentão gelado)",
+          "icone": "⭐",
+          "rende": "550 ml (≈ 18 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "2 paus de canela",
+            "6 cravos-da-índia e 2 estrelas de anis",
+            "1 pedaço de gengibre de 3 cm, fatiado",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar mascavo ou demerara (360 g)"
+          ],
+          "passos": [
+            "Ferva a água com todas as especiarias por 10 minutos, com a panela tampada.",
+            "Junte o açúcar e cozinhe mais 5 minutos.",
+            "Desligue e deixe as especiarias descansando até esfriar.",
+            "Coe e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás e uma rodela de laranja; sabor de festa junina, só que gelado.",
+          "dica": "Com suco de maçã no lugar da água com gás, vira um ponche para as festas de fim de ano."
+        },
+        {
+          "n": 40,
+          "nome": "Xarope de Mate com Limão",
+          "icone": "🧉",
+          "rende": "550 ml (≈ 18 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "3 colheres (sopa) de erva-mate tostada (chá-mate)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "Suco de 3 limões"
+          ],
+          "passos": [
+            "Ferva a água, desligue e jogue o mate; tampe por 8 minutos.",
+            "Coe e volte ao fogo com o açúcar por 5 minutos.",
+            "Desligue, espere amornar e junte o suco de limão.",
+            "Envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás e muito gelo: é o mate de praia, agora com gás.",
+          "dica": "O mate tem cafeína; para as crianças, prefira outros sabores."
+        }
+      ]
+    },
+    {
+      "nome": "Clássicos de refri",
+      "icone": "🥤",
+      "receitas": [
+        {
+          "n": 41,
+          "nome": "Xarope de Cola Caseira",
+          "icone": "🥤",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "40 min",
+          "ingredientes": [
+            "Casca de 1 laranja e de 1 limão, sem a parte branca",
+            "1 pau de canela, 4 cravos, 1 estrela de anis e 1 pitada de noz-moscada",
+            "2 xícaras (chá) de açúcar demerara (360 g) + 2 colheres (sopa) de açúcar para o caramelo",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "1 colher (chá) de essência de baunilha",
+            "1 colher (chá) de ácido cítrico"
+          ],
+          "passos": [
+            "Na panela seca, derreta as 2 colheres de açúcar até virar caramelo escuro, cor de café, sem deixar queimar.",
+            "Com cuidado, despeje a água (vai borbulhar) e mexa até o caramelo dissolver.",
+            "Junte as cascas, as especiarias e o açúcar demerara; ferva em fogo baixo por 15 minutos.",
+            "Desligue, junte a baunilha e o ácido cítrico, deixe esfriar e coe.",
+            "Envase e espere 1 dia antes de usar: o sabor fica mais redondo."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás bem gelada, com gelo e uma rodela de limão.",
+          "dica": "Não fica igual à da lata, mas lembra muito; ajuste a canela e o cravo ao seu gosto."
+        },
+        {
+          "n": 42,
+          "nome": "Xarope de Tônica Caseira",
+          "icone": "🫧",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "40 min",
+          "ingredientes": [
+            "Casca de 1 toranja e de 2 limões, sem a parte branca",
+            "2 talos de capim-santo picados",
+            "5 grãos de pimenta-da-jamaica (ou pimenta-do-reino)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "2 colheres (chá) de ácido cítrico"
+          ],
+          "passos": [
+            "Ferva a água com as cascas, o capim-santo e a pimenta por 15 minutos, com a panela tampada.",
+            "Desligue e deixe em infusão até amornar.",
+            "Coe, volte ao fogo com o açúcar e ferva por 5 minutos.",
+            "Desligue, junte o ácido cítrico e envase."
+          ],
+          "comoUsar": "1 a 2 colheres (sopa) em 200 ml de água com gás, gelo e limão; fica seca e amarguinha, com cara de tônica.",
+          "dica": "O amargor vem das cascas: se gosta de tônica bem amarga, deixe um pouco da parte branca da toranja."
+        },
+        {
+          "n": 43,
+          "nome": "Xarope Guaraná-Estilo",
+          "icone": "🍎",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "1 maçã gala picada com casca",
+            "1 colher (chá) de guaraná em pó",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1/2 colher (chá) de essência de baunilha",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Cozinhe a maçã na água por 10 minutos em fogo baixo.",
+            "Junte o açúcar e o guaraná em pó e ferva mais 5 minutos, mexendo.",
+            "Desligue e junte a baunilha e o ácido cítrico.",
+            "Coe num pano limpo, porque o guaraná em pó deixa resíduo, e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás bem gelada; lembra o guaraná de garrafinha.",
+          "dica": "Guaraná em pó tem cafeína: não aumente a dose e evite servir para crianças."
+        },
+        {
+          "n": 44,
+          "nome": "Xarope de Groselha",
+          "icone": "🔴",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "30 min",
+          "ingredientes": [
+            "250 g de groselhas vermelhas ou cranberries congeladas",
+            "1 colher (sopa) de flor de hibisco seca (para a cor)",
+            "1 xícara (chá) de água (240 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "Suco de 1 limão"
+          ],
+          "passos": [
+            "Cozinhe as frutas com a água e o hibisco por 10 minutos em fogo baixo, amassando.",
+            "Coe apertando bem e volte o caldo à panela.",
+            "Junte o açúcar e ferva por mais 8 minutos.",
+            "Desligue, junte o limão e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; ou no leite bem gelado, como na infância.",
+          "dica": "Sem groselha fresca, o cranberry congelado dá o mesmo azedinho e a cor vermelho-vivo."
+        },
+        {
+          "n": 45,
+          "nome": "Xarope de Ginger Ale (Gengibre)",
+          "icone": "🫚",
+          "rende": "550 ml (≈ 18 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "150 g de gengibre fresco ralado (≈ 1 xícara)",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar demerara (360 g)",
+            "Suco de 2 limões",
+            "1 pitada de pimenta-do-reino (opcional)"
+          ],
+          "passos": [
+            "Ferva o gengibre ralado na água por 15 minutos em fogo baixo, tampado.",
+            "Junte o açúcar e a pimenta e cozinhe mais 5 minutos.",
+            "Desligue, deixe esfriar com o gengibre e junte o limão.",
+            "Coe apertando bem num pano limpo e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; para mais picância, 3 colheres.",
+          "dica": "Gengibre bem lavado nem precisa descascar, é só ralar."
+        },
+        {
+          "n": 46,
+          "nome": "Xarope de Soda Limonada (Lima-Limão)",
+          "icone": "🍋",
+          "rende": "500 ml (≈ 16 copos)",
+          "tempo": "20 min",
+          "ingredientes": [
+            "Suco de 3 limões-taiti e de 2 limões-sicilianos (≈ 200 ml)",
+            "Raspas de 1 limão-taiti e de 1 siciliano",
+            "2 xícaras (chá) de açúcar refinado (400 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar e as raspas por 5 minutos.",
+            "Desligue e deixe as raspas 10 minutos na calda.",
+            "Junte os sucos e o ácido cítrico.",
+            "Coe numa peneira fina, para ficar transparente, e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás bem gelada; é o refri transparente de lima-limão.",
+          "dica": "Use açúcar refinado aqui: é o que deixa o xarope clarinho como o refri de verdade."
+        },
+        {
+          "n": 47,
+          "nome": "Xarope de Maçã Verde",
+          "icone": "🍏",
+          "rende": "550 ml (≈ 18 copos)",
+          "tempo": "25 min",
+          "ingredientes": [
+            "3 maçãs verdes (granny smith) picadas com casca",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "Suco de 1 limão",
+            "1 e 1/2 xícara (chá) de açúcar (300 g)",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Bata as maçãs com a água e o suco de limão no liquidificador, para não escurecer.",
+            "Coe num pano limpo, apertando bem.",
+            "Ferva o suco com o açúcar por 8 minutos, tirando a espuma.",
+            "Desligue, junte o ácido cítrico e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; é a soda italiana de maçã verde das lanchonetes.",
+          "dica": "Quanto mais verde e azeda a maçã, mais o sabor aparece no copo."
+        },
+        {
+          "n": 48,
+          "nome": "Xarope de Creme Soda (Baunilha)",
+          "icone": "🍦",
+          "rende": "450 ml (≈ 15 copos)",
+          "tempo": "20 min",
+          "ingredientes": [
+            "2 xícaras (chá) de açúcar demerara (360 g)",
+            "1 xícara (chá) de água (240 ml)",
+            "1 fava de baunilha aberta (ou 1 colher de sopa de essência de baunilha)",
+            "1 pitada de sal",
+            "1 colher (chá) rasa de ácido cítrico"
+          ],
+          "passos": [
+            "Ferva a água com o açúcar e a fava raspada por 8 minutos em fogo baixo.",
+            "Desligue e junte o sal e o ácido cítrico.",
+            "Se for usar essência, coloque só agora, com o fogo desligado.",
+            "Envase deixando a fava dentro do vidro."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás; com uma bola de sorvete de creme por cima, vira sobremesa.",
+          "dica": "A fava dentro do vidro deixa o sabor cada dia mais forte."
+        },
+        {
+          "n": 49,
+          "nome": "Xarope de Tutti-Frutti (estilo tubaína)",
+          "icone": "🍬",
+          "rende": "600 ml (≈ 20 copos)",
+          "tempo": "35 min",
+          "ingredientes": [
+            "1 maçã picada com casca",
+            "1 xícara (chá) de abacaxi picado",
+            "Suco de 1 laranja",
+            "1 e 1/2 xícara (chá) de água (360 ml)",
+            "2 xícaras (chá) de açúcar (400 g)",
+            "1/2 colher (chá) de essência de baunilha"
+          ],
+          "passos": [
+            "Cozinhe a maçã e o abacaxi na água por 10 minutos em fogo baixo.",
+            "Coe apertando bem e volte o caldo à panela com o suco de laranja e o açúcar.",
+            "Ferva por 8 minutos, tirando a espuma.",
+            "Desligue, junte a baunilha e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) por copo de 200 ml de água com gás; é o gosto da tubaína de garrafa de vidro.",
+          "dica": "Para a cor dourada de tubaína, queime 1 colher do açúcar na panela antes de juntar o caldo."
+        },
+        {
+          "n": 50,
+          "nome": "Xarope de Café",
+          "icone": "☕",
+          "rende": "400 ml (≈ 13 copos)",
+          "tempo": "20 min",
+          "ingredientes": [
+            "1 xícara (chá) de café coado bem forte (240 ml)",
+            "1 e 1/2 xícara (chá) de açúcar demerara (270 g)",
+            "1/2 colher (chá) de essência de baunilha",
+            "Casca de 1/2 laranja (opcional)"
+          ],
+          "passos": [
+            "Leve o café, o açúcar e a casca de laranja ao fogo baixo e mexa até dissolver.",
+            "Ferva por 5 minutos, sem deixar subir.",
+            "Desligue, tire a casca e junte a baunilha.",
+            "Espere esfriar e envase."
+          ],
+          "comoUsar": "2 colheres (sopa) em 200 ml de água com gás e gelo, com uma fatia de laranja; lembra o café gelado com gás das cafeterias.",
+          "dica": "Tem cafeína: prefira tomar de manhã ou à tarde."
+        }
+      ]
+    }
+  ]
+}

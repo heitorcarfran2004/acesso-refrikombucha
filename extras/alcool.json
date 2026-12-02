@@ -1,0 +1,924 @@
+{
+  "id": "alcool",
+  "titulo": "Faça Sua Cerveja, Hidromel e Vinho em Casa",
+  "intro": "Se você já faz refri de kombucha, já sabe o mais importante: fermento gosta de limpeza, paciência e temperatura certa. Aqui estão 36 receitas pensadas para a cozinha de casa, com garrafão de 5 litros e utensílios que você já tem. Escolha uma, separe uma tarde e vamos juntos.",
+  "aviso": "Bebida alcoólica: conteúdo para maiores de 18 anos. Beba com moderação, não dirija depois de beber e não ofereça a gestantes. Produção caseira para consumo próprio, sem venda. Nunca destile.",
+  "antes": [
+    {
+      "icone": "🧰",
+      "titulo": "O que você precisa",
+      "texto": "Uma panela de 6 a 8 litros, um garrafão de vidro de 5 L com airlock (batoque) e rolha furada, funil, peneira fina, sifão de mangueira, colher comprida e um pote de boca larga para as frutas. Para engarrafar: garrafas de cerveja com tampinha, com tampa de pressão ou PET de refrigerante. Marque no garrafão as linhas de 4 L e 4,5 L com caneta."
+    },
+    {
+      "icone": "🧼",
+      "titulo": "Higiene e sanitização",
+      "texto": "Tudo que encosta na bebida depois da fervura precisa estar limpo e sanitizado. Lave com detergente neutro, enxágue bem e borrife álcool 70% (ou use sanitizante de cervejaria, como ácido peracético). Deixe escorrer, sem secar com pano. Evite água sanitária: se usar, enxágue muitas vezes com água fervida, porque o cloro deixa gosto de remédio."
+    },
+    {
+      "icone": "🫧",
+      "titulo": "Airlock e garrafão",
+      "texto": "O airlock deixa o gás sair e impede a entrada de ar e mosquitinhos. Encha até a marca com água fervida ou álcool. Bolhas indicam fermentação; quando param, quase sempre ela terminou. Para trasfegar (tirar a borra), passe com o sifão para a panela sanitizada, lave o garrafão e volte a bebida, sem levantar o depósito do fundo."
+    },
+    {
+      "icone": "🌡️",
+      "titulo": "Temperatura e tempo",
+      "texto": "Cerveja gosta de 16 a 20 °C; hidromel e vinho, de 18 a 24 °C. Acima de 26 °C aparecem sabores de solvente e dor de cabeça no gole. No calor brasileiro, use o cômodo mais fresco, uma caixa de isopor com garrafas de gelo trocadas 2 vezes ao dia ou uma toalha molhada em volta do garrafão. Longe do sol, sempre."
+    },
+    {
+      "icone": "🍾",
+      "titulo": "Gás na garrafa sem estourar",
+      "texto": "Só engarrafe com açúcar quando a fermentação acabou: 5 dias sem bolhas e gosto sem doçura. Use 6 g de açúcar por litro, no máximo 7 g, dissolvido em 50 ml de água fervida e misturado à bebida inteira na panela. Encha uma PET como testemunha: quando ficar dura ao apertar, leve todas à geladeira. Nunca use garrafa fina de suco ou conserva."
+    },
+    {
+      "icone": "⚠️",
+      "titulo": "Sinais de que deu errado",
+      "texto": "Mofo peludo, verde ou preto, na superfície: jogue fora. Cheiro forte de vinagre: entrou ar e bactéria. Película branca lisa: excesso de ar, retire e prove. Cheiro de ovo podre leve costuma passar sozinho. Nada de bolhas em 48 horas: aqueça o ambiente ou junte fermento novo. Na dúvida sobre segurança, não beba."
+    },
+    {
+      "icone": "🧪",
+      "titulo": "Fermento: qual comprar e alternativas",
+      "texto": "Cerveja: fermento ale seco em sachê (tipo US-05, S-04 ou WB-06); meio sachê basta para 4 L, e o resto fica na geladeira bem fechado por até 1 mês. Vinho e hidromel: fermento de vinho ou champanhe (tipo EC-1118 ou 71B). Fermento de pão funciona no aperto, mas deixa gosto de pão. Nutriente: passas ou fermento de pão fervido."
+    }
+  ],
+  "secoes": [
+    {
+      "nome": "Cervejas",
+      "icone": "🍺",
+      "receitas": [
+        {
+          "n": 1,
+          "nome": "Cerveja Clara Leve (tipo Pilsen)",
+          "icone": "🍺",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "400 g de extrato de malte seco extra claro",
+            "7 g de lúpulo Saaz ou Hallertau em pellet (4 g + 3 g)",
+            "1/2 sachê de fermento de cerveja ale (tipo US-05), cerca de 5 g",
+            "3 L de água filtrada para a fervura",
+            "Cerca de 1,5 L de água filtrada fervida e fria para completar",
+            "24 g de açúcar para o gás (2 colheres de sopa rasas)"
+          ],
+          "passos": [
+            "Aqueça 3 L de água até fumegar, desligue o fogo e dissolva o extrato aos poucos, mexendo para não empelotar.",
+            "Volte ao fogo e, quando ferver, junte 4 g de lúpulo e cozinhe destampado por 45 minutos, de olho para não transbordar.",
+            "Nos últimos 10 minutos, coloque os outros 3 g de lúpulo.",
+            "Tampe e esfrie a panela na pia com água e gelo até uns 20 °C.",
+            "Passe pela peneira e pelo funil sanitizados para o garrafão, complete com água fria até 4 L, chacoalhe 1 minuto e polvilhe o fermento.",
+            "Encaixe o airlock e fermente 2 semanas no canto mais fresco da casa, entre 16 e 19 °C.",
+            "Engarrafe com o açúcar do gás, deixe 2 semanas fora da geladeira e depois gele bem."
+          ],
+          "dica": "Quanto mais fresca a fermentação, mais limpa e leve fica esta cerveja."
+        },
+        {
+          "n": 2,
+          "nome": "Cerveja de Trigo (estilo Weiss)",
+          "icone": "🌾",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco de trigo",
+            "4 g de lúpulo Hallertau em pellet",
+            "1/2 sachê de fermento de trigo (tipo WB-06)",
+            "3 L de água filtrada para a fervura",
+            "Cerca de 1,5 L de água filtrada fervida e fria para completar",
+            "28 g de açúcar para o gás (2 colheres de sopa cheias)"
+          ],
+          "passos": [
+            "Aqueça 3 L de água até fumegar, desligue e dissolva o extrato de trigo mexendo sem parar.",
+            "Leve à fervura, junte todo o lúpulo e ferva destampado por 45 minutos.",
+            "Esfrie a panela tampada em banho de água e gelo até uns 20 °C.",
+            "Coe para o garrafão sanitizado, complete até 4 L, chacoalhe bem e junte o fermento.",
+            "Fermente com airlock por 2 semanas entre 18 e 21 °C.",
+            "Engarrafe com o açúcar do gás, espere 2 semanas e sirva gelada, sem filtrar."
+          ],
+          "dica": "A turbidez e o aroma de banana e cravo são o charme do estilo, não defeito."
+        },
+        {
+          "n": 3,
+          "nome": "Cerveja de Mel",
+          "icone": "🍯",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "400 g de extrato de malte seco claro",
+            "250 g de mel (de laranjeira ou silvestre)",
+            "6 g de lúpulo Hallertau ou Saaz (4 g + 2 g)",
+            "1/2 sachê de fermento ale (tipo US-05)",
+            "3 L de água filtrada para a fervura",
+            "Cerca de 1,5 L de água fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte 4 g de lúpulo e ferva destampado por 45 minutos, colocando os 2 g restantes nos últimos 10 minutos.",
+            "Desligue o fogo e misture o mel imediatamente, sem voltar a ferver.",
+            "Esfrie em banho de gelo até 20 °C, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento, encaixe o airlock e fermente 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e deixe 2 semanas carbonatando antes de gelar."
+          ],
+          "dica": "O mel fermenta quase todo, então a cerveja fica seca com perfume floral, não doce."
+        },
+        {
+          "n": 4,
+          "nome": "Cerveja de Gengibre com Limão",
+          "icone": "🫚",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco claro",
+            "4 g de lúpulo de amargor (qualquer variedade em pellet)",
+            "30 g de gengibre fresco ralado",
+            "Raspas de 1 limão-taiti (só a parte verde)",
+            "1/2 sachê de fermento ale (tipo US-05)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte o lúpulo e ferva destampado por 45 minutos.",
+            "Nos últimos 10 minutos, coloque o gengibre ralado e as raspas de limão.",
+            "Esfrie em banho de gelo, coe bem pela peneira para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e espere 2 semanas antes de gelar."
+          ],
+          "dica": "Quer mais ardidinho? Aumente para 50 g de gengibre na próxima leva."
+        },
+        {
+          "n": 5,
+          "nome": "Puro Malte Dourada (estilo Pale Ale)",
+          "icone": "🍻",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "500 g de extrato de malte seco claro",
+            "15 g de lúpulo Cascade em pellet (5 g + 5 g + 5 g)",
+            "1/2 sachê de fermento ale americano (tipo US-05)",
+            "3 L de água filtrada para a fervura",
+            "Cerca de 1,5 L de água fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte 5 g de Cascade e ferva destampado por 45 minutos.",
+            "Coloque mais 5 g nos últimos 10 minutos e os 5 g finais logo depois de desligar o fogo.",
+            "Espere 10 minutos, esfrie em banho de gelo e coe para o garrafão, completando até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e gele depois de 2 semanas."
+          ],
+          "dica": "Esta é a melhor receita para começar: equilibrada, cheirosa e difícil de errar."
+        },
+        {
+          "n": 6,
+          "nome": "IPA Caseira Bem Lupulada",
+          "icone": "🌿",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "600 g de extrato de malte seco claro",
+            "26 g de lúpulo Cascade ou Citra em pellet (8 g + 8 g + 10 g)",
+            "1/2 sachê de fermento ale americano (tipo US-05)",
+            "3 L de água filtrada para a fervura",
+            "Cerca de 1,5 L de água fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte 8 g de lúpulo e ferva destampado por 45 minutos, colocando mais 8 g nos últimos 10 minutos.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 10 dias entre 17 e 20 °C.",
+            "Coloque os 10 g finais de lúpulo direto no garrafão pelo funil e espere mais 4 dias.",
+            "Engarrafe com o sifão sem puxar o depósito, junte o açúcar do gás e gele após 2 semanas."
+          ],
+          "dica": "IPA perde aroma com o tempo, então beba nos primeiros 2 meses."
+        },
+        {
+          "n": 7,
+          "nome": "Cerveja Preta (estilo Stout)",
+          "icone": "🖤",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 3 de garrafa",
+          "ingredientes": [
+            "500 g de extrato de malte seco escuro",
+            "60 g de cevada torrada moída",
+            "6 g de lúpulo de amargor em pellet (tipo Fuggle ou Magnum)",
+            "1/2 sachê de fermento ale inglês (tipo S-04)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "20 g de açúcar para o gás (menos gás, como pede o estilo)"
+          ],
+          "passos": [
+            "Coloque a cevada torrada num saquinho de voal e deixe de molho nos 3 L de água a 70 °C por 20 minutos, depois retire.",
+            "Desligue o fogo, dissolva o extrato escuro e leve para ferver.",
+            "Junte o lúpulo e ferva destampado por 45 minutos.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e espere 3 semanas, porque cerveja escura melhora com o descanso."
+          ],
+          "dica": "Sirva menos gelada que as claras para sentir o sabor de café e chocolate do malte."
+        },
+        {
+          "n": 8,
+          "nome": "Cerveja Vermelha (estilo Red Ale)",
+          "icone": "🔴",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco claro",
+            "100 g de malte caramelo (cristal) moído",
+            "10 g de lúpulo em pellet (6 g + 4 g)",
+            "1/2 sachê de fermento ale (tipo US-05 ou S-04)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Deixe o malte caramelo num saquinho de voal nos 3 L de água a 70 °C por 30 minutos e retire escorrendo, sem espremer.",
+            "Desligue o fogo, dissolva o extrato e leve para ferver.",
+            "Junte 6 g de lúpulo, ferva destampado por 45 minutos e coloque os 4 g restantes nos últimos 10.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e gele após 2 semanas."
+          ],
+          "dica": "O malte caramelo dá a cor avermelhada e um docinho de caramelo no final do gole."
+        },
+        {
+          "n": 9,
+          "nome": "Witbier com Laranja e Coentro",
+          "icone": "🍊",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco de trigo",
+            "4 g de lúpulo Hallertau ou Saaz",
+            "Casca de 1 laranja-baía, só a parte laranja, sem o branco",
+            "5 g de sementes de coentro levemente amassadas",
+            "1/2 sachê de fermento de trigo (tipo WB-06)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "28 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte o lúpulo e ferva destampado por 45 minutos.",
+            "Nos últimos 5 minutos, coloque a casca de laranja e o coentro amassado.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 18 e 21 °C.",
+            "Engarrafe com o açúcar do gás e sirva bem gelada após 2 semanas."
+          ],
+          "dica": "Amasse o coentro com o fundo de um copo, só para rachar as sementes."
+        },
+        {
+          "n": 10,
+          "nome": "Cerveja Morena de Rapadura",
+          "icone": "🟤",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "400 g de extrato de malte seco claro",
+            "200 g de rapadura ralada",
+            "6 g de lúpulo de amargor em pellet",
+            "1/2 sachê de fermento ale inglês (tipo S-04)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, fora do fogo, e leve para ferver.",
+            "Junte o lúpulo e ferva destampado por 45 minutos.",
+            "Nos últimos 10 minutos, coloque a rapadura ralada e mexa até derreter.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "Engarrafe com o açúcar do gás e espere 2 semanas antes de gelar."
+          ],
+          "dica": "A rapadura deixa a cerveja mais seca e com um fundinho de melado bem brasileiro."
+        },
+        {
+          "n": 11,
+          "nome": "Cerveja Escura de Café (estilo Porter)",
+          "icone": "☕",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas no garrafão + 3 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco escuro",
+            "60 g de malte chocolate moído",
+            "6 g de lúpulo de amargor em pellet",
+            "150 ml de café coado bem forte, já frio",
+            "1/2 sachê de fermento ale inglês (tipo S-04)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "20 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Deixe o malte chocolate num saquinho de voal nos 3 L de água a 70 °C por 20 minutos e retire.",
+            "Desligue o fogo, dissolva o extrato escuro, leve para ferver, junte o lúpulo e ferva destampado por 45 minutos.",
+            "Esfrie em banho de gelo, coe para o garrafão e complete até 4 L.",
+            "Chacoalhe, junte o fermento e fermente com airlock por 2 semanas entre 17 e 20 °C.",
+            "No dia de engarrafar, misture o café frio e o açúcar do gás na panela junto com a cerveja.",
+            "Engarrafe e espere 3 semanas antes de gelar."
+          ],
+          "dica": "Prove o café antes: se ele é gostoso puro, vai ficar gostoso na cerveja."
+        },
+        {
+          "n": 12,
+          "nome": "Cerveja de Trigo com Manga",
+          "icone": "🥭",
+          "rende": "cerca de 4 litros (12 long necks)",
+          "tempo": "2 semanas e meia no garrafão + 2 de garrafa",
+          "ingredientes": [
+            "450 g de extrato de malte seco de trigo",
+            "4 g de lúpulo de baixo amargor em pellet",
+            "500 g de manga bem madura (tipo Palmer ou Tommy), sem casca",
+            "1/2 sachê de fermento ale (tipo US-05)",
+            "3 L de água para a fervura e cerca de 1,5 L fervida e fria para completar",
+            "24 g de açúcar para o gás"
+          ],
+          "passos": [
+            "Dissolva o extrato em 3 L de água quente, leve para ferver, junte o lúpulo e ferva destampado por 45 minutos.",
+            "Esfrie em banho de gelo, coe para o garrafão, complete até 4 L, chacoalhe e junte o fermento.",
+            "Fermente com airlock por 1 semana entre 17 e 20 °C.",
+            "Bata a manga, aqueça a polpa até 70 °C por 10 minutos e deixe esfriar tampada.",
+            "Coloque a polpa no garrafão pelo funil e deixe fermentar mais 10 dias.",
+            "Engarrafe com o sifão sem puxar o depósito, junte o açúcar do gás e gele após 2 semanas."
+          ],
+          "dica": "A fruta entra depois da fase agitada para o aroma não sair junto com o gás."
+        }
+      ]
+    },
+    {
+      "nome": "Hidroméis",
+      "icone": "🍯",
+      "receitas": [
+        {
+          "n": 13,
+          "nome": "Hidromel Tradicional",
+          "icone": "🍯",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "4 a 6 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,3 kg de mel (silvestre ou de laranjeira)",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê (5 g) de fermento de vinho ou champanhe (tipo EC-1118 ou 71B)",
+            "2 g de nutriente de levedura ou 1/2 colher (chá) de fermento de pão fervido em 50 ml de água",
+            "15 uvas-passas picadas",
+            "Suco de 1/2 limão"
+          ],
+          "passos": [
+            "Aqueça 2 L de água até ficar morna, sem ferver, e dissolva o mel mexendo bem.",
+            "Passe pelo funil para o garrafão sanitizado, junte as passas e o limão e complete com água fria até 4,5 L.",
+            "Chacoalhe forte por 2 minutos, junte o nutriente e o fermento e encaixe o airlock.",
+            "Deixe em lugar escuro entre 18 e 24 °C, girando o garrafão de leve uma vez por dia na primeira semana.",
+            "Quando as bolhas pararem (3 a 6 semanas), trasfegue com o sifão deixando a borra no fundo.",
+            "Descanse mais 2 meses até clarear e engarrafe sem açúcar."
+          ],
+          "dica": "O mel define o sabor: mel de laranjeira deixa o hidromel mais delicado e floral."
+        },
+        {
+          "n": 14,
+          "nome": "Hidromel Espumante",
+          "icone": "🥂",
+          "rende": "cerca de 4 litros (12 garrafinhas)",
+          "tempo": "6 semanas + 3 de garrafa",
+          "ingredientes": [
+            "1,1 kg de mel claro",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de champanhe (tipo EC-1118)",
+            "2 g de nutriente de levedura ou 15 passas + fermento de pão fervido",
+            "Suco de 1 limão",
+            "24 g de açúcar para o gás (6 g por litro)"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão, junte o limão e complete até 4,5 L.",
+            "Chacoalhe 2 minutos, junte nutriente e fermento, encaixe o airlock e fermente entre 18 e 22 °C.",
+            "Espere até não haver bolhas por 5 dias seguidos e o gosto estar totalmente seco, sem doçura.",
+            "Trasfegue e aguarde mais 2 semanas para clarear.",
+            "Misture o açúcar dissolvido em 50 ml de água fervida e engarrafe em garrafas de cerveja ou PET.",
+            "Deixe 2 a 3 semanas fora da geladeira, controlando a PET testemunha, e depois gele."
+          ],
+          "dica": "Este é o único hidromel com gás do guia: siga o açúcar à risca para nenhuma garrafa estourar."
+        },
+        {
+          "n": 15,
+          "nome": "Hidromel de Caju",
+          "icone": "🍹",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "500 g de polpa de caju congelada (ou 4 cajus maduros batidos e coados)",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho branco (tipo 71B ou EC-1118)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "10 uvas-passas picadas"
+          ],
+          "passos": [
+            "Descongele a polpa, aqueça até 70 °C por 10 minutos e deixe esfriar tampada.",
+            "Dissolva o mel em 2 L de água morna e passe para o garrafão junto com a polpa e as passas.",
+            "Complete com água fria até 4,5 L, chacoalhe forte e junte nutriente e fermento.",
+            "Encaixe o airlock e fermente entre 18 e 24 °C até as bolhas pararem.",
+            "Trasfegue duas vezes, com 3 semanas de intervalo, porque a polpa deixa bastante borra.",
+            "Engarrafe quando estiver límpido e sem bolhas."
+          ],
+          "dica": "Caju tem um travo natural na boca que vai suavizando com o descanso."
+        },
+        {
+          "n": 16,
+          "nome": "Hidromel de Maracujá",
+          "icone": "💛",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,3 kg de mel",
+            "250 g de polpa de maracujá (é bem ácida, não exagere)",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "10 uvas-passas picadas"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão com as passas e complete até 4,5 L.",
+            "Chacoalhe forte, junte nutriente e fermento e encaixe o airlock.",
+            "Fermente 2 semanas entre 18 e 24 °C.",
+            "Aqueça a polpa até 70 °C por 10 minutos, esfrie e coloque no garrafão pelo funil.",
+            "Espere as bolhas pararem, trasfegue e descanse 2 meses.",
+            "Engarrafe quando estiver límpido."
+          ],
+          "dica": "Adicionar o maracujá na segunda semana guarda muito mais do perfume da fruta."
+        },
+        {
+          "n": 17,
+          "nome": "Hidromel com Especiarias",
+          "icone": "🎄",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,3 kg de mel",
+            "Água filtrada até completar 4,5 L",
+            "1 pau de canela, 3 cravos e 1 rodela fina de gengibre",
+            "1 pitada de noz-moscada ralada",
+            "1 sachê de fermento de vinho (tipo 71B ou EC-1118)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "15 uvas-passas picadas"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão com as passas e complete até 4,5 L.",
+            "Chacoalhe forte, junte nutriente e fermento, encaixe o airlock e fermente entre 18 e 24 °C.",
+            "Quando as bolhas pararem, ferva as especiarias em 300 ml de água por 5 minutos e deixe esfriar tampado.",
+            "Trasfegue o hidromel para a panela, junte o chá coado aos poucos, provando, e volte ao garrafão.",
+            "Descanse 2 meses e engarrafe."
+          ],
+          "dica": "Coloque o chá aos poucos: especiaria demais domina tudo e não tem volta."
+        },
+        {
+          "n": 18,
+          "nome": "Hidromel de Laranja, Cravo e Passas (com fermento de pão)",
+          "icone": "🍊",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "2 a 3 meses no garrafão",
+          "ingredientes": [
+            "1,5 kg de mel",
+            "1 laranja grande bem lavada, cortada em pedaços pequenos com casca",
+            "25 uvas-passas",
+            "1 pau de canela e 1 cravo",
+            "1 colher (chá) rasa de fermento biológico seco de pão",
+            "Água filtrada até completar 4,5 L"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna e passe para o garrafão.",
+            "Coloque os pedaços de laranja, as passas, a canela e o cravo pelo gargalo.",
+            "Complete com água até 4,5 L, chacoalhe forte e polvilhe o fermento de pão.",
+            "Encaixe o airlock e deixe quieto entre 20 e 25 °C, sem mexer e sem trasfegar.",
+            "Espere de 2 a 3 meses, até a bebida ficar límpida e a laranja afundar.",
+            "Passe com o sifão direto para as garrafas, sem levantar o fundo."
+          ],
+          "dica": "O fermento de pão para mais cedo, por isso este hidromel fica naturalmente adocicado."
+        },
+        {
+          "n": 19,
+          "nome": "Hidromel de Hibisco",
+          "icone": "🌺",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "15 g de flor de hibisco seca",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "10 uvas-passas picadas"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão com as passas e complete até 4,5 L.",
+            "Chacoalhe forte, junte nutriente e fermento e fermente com airlock entre 18 e 24 °C.",
+            "Quando as bolhas diminuírem bastante, ferva 300 ml de água, desligue e deixe o hibisco em infusão por 10 minutos.",
+            "Coe, deixe esfriar tampado e junte ao garrafão pelo funil.",
+            "Espere as bolhas pararem, trasfegue e descanse 2 meses antes de engarrafar."
+          ],
+          "dica": "Guarde as garrafas no escuro para a cor rubi não desbotar."
+        },
+        {
+          "n": 20,
+          "nome": "Hidromel de Gengibre e Limão",
+          "icone": "🍋",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "40 g de gengibre fresco em fatias finas",
+            "Raspas e suco de 2 limões-taiti",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho ou champanhe",
+            "2 g de nutriente de levedura ou fermento de pão fervido"
+          ],
+          "passos": [
+            "Ferva o gengibre e as raspas em 1 L de água por 10 minutos e desligue.",
+            "Dissolva o mel nessa água ainda morna, coe e passe para o garrafão.",
+            "Junte o suco dos limões e complete com água fria até 4,5 L.",
+            "Chacoalhe forte, junte nutriente e fermento e fermente com airlock entre 18 e 24 °C.",
+            "Quando as bolhas pararem, trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "Fica ótimo servido bem gelado com uma rodela de limão no copo."
+        },
+        {
+          "n": 21,
+          "nome": "Hidromel de Acerola",
+          "icone": "🍒",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "400 g de polpa de acerola congelada",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "10 uvas-passas picadas"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão com as passas e complete até 4 L.",
+            "Chacoalhe forte, junte nutriente e fermento e fermente com airlock por 2 semanas.",
+            "Aqueça a polpa até 70 °C por 10 minutos, esfrie e coloque no garrafão pelo funil.",
+            "Espere as bolhas pararem e trasfegue deixando a borra da fruta.",
+            "Descanse 2 meses, trasfegue de novo se precisar e engarrafe."
+          ],
+          "dica": "A acerola deixa uma acidez viva que combina com mel mais escuro, como o de eucalipto."
+        },
+        {
+          "n": 22,
+          "nome": "Hidromel de Cacau e Baunilha",
+          "icone": "🍫",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "6 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,3 kg de mel",
+            "40 g de nibs de cacau",
+            "1 fava de baunilha aberta (ou 1 colher de chá de extrato natural)",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B)",
+            "2 g de nutriente de levedura ou fermento de pão fervido"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão e complete até 4,5 L.",
+            "Chacoalhe forte, junte nutriente e fermento e fermente com airlock entre 18 e 24 °C.",
+            "Quando as bolhas pararem, trasfegue para o garrafão limpo.",
+            "Toste os nibs 3 minutos na frigideira seca, deixe esfriar e coloque no garrafão junto com a baunilha picada.",
+            "Prove a cada 3 dias e, quando o sabor agradar (1 a 2 semanas), trasfegue para tirar os nibs.",
+            "Descanse 2 meses e engarrafe."
+          ],
+          "dica": "Tostar os nibs realça o chocolate e ainda deixa tudo mais seguro."
+        },
+        {
+          "n": 23,
+          "nome": "Hidromel de Cupuaçu",
+          "icone": "🍈",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "6 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "500 g de polpa de cupuaçu congelada",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B ou EC-1118)",
+            "2 g de nutriente de levedura ou fermento de pão fervido",
+            "10 uvas-passas picadas"
+          ],
+          "passos": [
+            "Aqueça a polpa com 500 ml de água até 70 °C por 10 minutos e deixe esfriar tampada.",
+            "Dissolva o mel em 1,5 L de água morna e passe para o garrafão junto com a polpa e as passas.",
+            "Complete com água fria até 4,5 L, chacoalhe forte e junte nutriente e fermento.",
+            "Fermente com airlock entre 18 e 24 °C até as bolhas pararem.",
+            "Trasfegue duas vezes, com 3 semanas de intervalo, pois o cupuaçu solta muita borra.",
+            "Engarrafe quando estiver límpido."
+          ],
+          "dica": "O cupuaçu deixa um aroma amanteigado que ninguém adivinha de primeira."
+        },
+        {
+          "n": 24,
+          "nome": "Hidromel de Café",
+          "icone": "☕",
+          "rende": "cerca de 4 litros (5 garrafas de vinho)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,2 kg de mel",
+            "40 g de café moído grosso",
+            "400 ml de água gelada para o café",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho (tipo 71B)",
+            "2 g de nutriente de levedura ou fermento de pão fervido"
+          ],
+          "passos": [
+            "Dissolva o mel em 2 L de água morna, passe para o garrafão e complete até 4 L.",
+            "Chacoalhe forte, junte nutriente e fermento e fermente com airlock entre 18 e 24 °C.",
+            "Quando as bolhas pararem, misture o café com a água gelada e deixe 12 horas na geladeira.",
+            "Coe o café no pano ou filtro de papel e trasfegue o hidromel para a panela.",
+            "Junte o café coado aos poucos, provando, volte ao garrafão e descanse 2 meses antes de engarrafar."
+          ],
+          "dica": "O café preparado a frio fica sem amargor e não briga com o mel."
+        }
+      ]
+    },
+    {
+      "nome": "Vinhos de fruta",
+      "icone": "🍷",
+      "receitas": [
+        {
+          "n": 25,
+          "nome": "Vinho de Jabuticaba",
+          "icone": "🍷",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "3 kg de jabuticabas maduras",
+            "1 kg de açúcar",
+            "2,5 L de água filtrada",
+            "1 sachê de fermento de vinho tinto",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (opcional, ajuda a clarear)"
+          ],
+          "passos": [
+            "Lave as jabuticabas e amasse no pote de boca larga sanitizado, sem triturar as sementes.",
+            "Dissolva o açúcar em 1 L de água morna, junte o resto da água e despeje sobre as frutas.",
+            "Com a mistura abaixo de 28 °C, junte enzima, nutriente e fermento e cubra com um pano preso com elástico.",
+            "Mexa duas vezes por dia por 5 dias, afundando as cascas.",
+            "Coe na peneira apertando bem e passe o líquido para o garrafão com airlock.",
+            "Fermente até as bolhas pararem (3 a 4 semanas), trasfegue e descanse 2 meses antes de engarrafar."
+          ],
+          "dica": "Na safra, congele jabuticabas: elas funcionam igualmente bem fora de época."
+        },
+        {
+          "n": 26,
+          "nome": "Vinho de Caju",
+          "icone": "🍹",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 3 meses de descanso",
+          "ingredientes": [
+            "2,5 kg de caju bem maduro, sem a castanha",
+            "1 kg de açúcar",
+            "Água filtrada até completar 4,5 L",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Lave os cajus, bata no liquidificador com 1 L de água e coe na peneira apertando bem.",
+            "Dissolva o açúcar em 1 L de água morna e misture ao suco.",
+            "Passe para o garrafão, complete com água até 4,5 L e espere ficar abaixo de 28 °C.",
+            "Junte enzima, nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem, trasfegue e repita depois de 3 semanas.",
+            "Descanse 3 meses e engarrafe."
+          ],
+          "dica": "Caju verde amarra demais a boca: use só os bem maduros e perfumados."
+        },
+        {
+          "n": 27,
+          "nome": "Vinho de Laranja",
+          "icone": "🍊",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "3 L de suco de laranja-pera espremido na hora e coado (cerca de 25 laranjas)",
+            "700 g de açúcar",
+            "1 L de água filtrada",
+            "Casca de 2 laranjas, só a parte laranja",
+            "1 xícara de chá preto forte, frio",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas"
+          ],
+          "passos": [
+            "Ferva a água com as cascas por 5 minutos, desligue e dissolva o açúcar.",
+            "Coe, deixe esfriar e passe para o garrafão junto com o suco e o chá preto.",
+            "Chacoalhe, junte nutriente e fermento e encaixe o airlock.",
+            "Fermente entre 18 e 24 °C até as bolhas pararem, cerca de 4 semanas.",
+            "Trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "O chá preto dá o tanino que a laranja não tem e deixa o vinho mais encorpado."
+        },
+        {
+          "n": 28,
+          "nome": "Vinho Tinto de Uva Bordô ou Isabel",
+          "icone": "🍇",
+          "rende": "cerca de 3,5 litros (4 a 5 garrafas)",
+          "tempo": "5 semanas + 3 meses de descanso",
+          "ingredientes": [
+            "5 kg de uva Bordô ou Isabel bem madura",
+            "400 g de açúcar",
+            "1 sachê de fermento de vinho tinto",
+            "2 g de nutriente de levedura (ou 1/2 colher de chá de fermento de pão fervido)",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Tire os cachos do talo, descarte bagas estragadas e amasse as uvas com as mãos limpas no pote de boca larga.",
+            "Misture o açúcar, a enzima, o nutriente e o fermento.",
+            "Cubra com pano e afunde as cascas duas vezes por dia por 5 a 7 dias.",
+            "Coe na peneira, apertando bem o bagaço, e passe o líquido para o garrafão com airlock.",
+            "Fermente até as bolhas pararem, trasfegue e repita depois de 1 mês.",
+            "Descanse 3 meses e engarrafe."
+          ],
+          "dica": "Quanto mais tempo com as cascas, mais cor e corpo; 5 dias já dão um tinto bonito."
+        },
+        {
+          "n": 29,
+          "nome": "Vinho Branco de Uva Niágara",
+          "icone": "🥂",
+          "rende": "cerca de 3,5 litros (4 a 5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "5 kg de uva Niágara bem madura",
+            "400 g de açúcar",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 1/2 colher (chá) de fermento de pão fervido",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Tire os cachos do talo e amasse as uvas no pote de boca larga sanitizado.",
+            "Coe logo na peneira, apertando bem, porque o vinho branco fermenta sem as cascas.",
+            "Dissolva o açúcar no suco e passe para o garrafão.",
+            "Junte enzima, nutriente e fermento, encaixe o airlock e fermente no lugar mais fresco da casa, de 16 a 20 °C.",
+            "Quando as bolhas pararem, trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "Sirva bem gelado: o aroma de uva de mesa aparece inteiro no copo."
+        },
+        {
+          "n": 30,
+          "nome": "Vinho de Abacaxi",
+          "icone": "🍍",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "2 abacaxis maduros (cerca de 2,5 kg), sem casca",
+            "1 kg de açúcar",
+            "Água filtrada até completar 4,5 L",
+            "1 xícara de chá preto forte, frio",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas"
+          ],
+          "passos": [
+            "Bata o abacaxi com 1 L de água e coe na peneira apertando bem.",
+            "Dissolva o açúcar em 1 L de água morna e misture ao suco com o chá preto.",
+            "Passe para o garrafão, complete até 4,5 L e espere ficar abaixo de 28 °C.",
+            "Junte nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem, trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "O abacaxi bem amarelo e perfumado faz toda a diferença no resultado."
+        },
+        {
+          "n": 31,
+          "nome": "Vinho de Morango",
+          "icone": "🍓",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "2,5 kg de morangos maduros, sem as folhinhas",
+            "900 g de açúcar",
+            "2,5 L de água filtrada",
+            "1 sachê de fermento de vinho",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Lave e amasse os morangos com garfo no pote de boca larga sanitizado.",
+            "Dissolva o açúcar em 1 L de água morna, junte o resto da água e despeje sobre a fruta.",
+            "Abaixo de 28 °C, junte enzima, nutriente e fermento e cubra com pano.",
+            "Mexa duas vezes por dia por 5 dias e coe na peneira, sem espremer demais.",
+            "Passe para o garrafão com airlock, fermente até as bolhas pararem, trasfegue e descanse 2 meses."
+          ],
+          "dica": "A cor rosada desbota na luz, então guarde as garrafas em armário fechado."
+        },
+        {
+          "n": 32,
+          "nome": "Vinho de Amora",
+          "icone": "🫐",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 3 meses de descanso",
+          "ingredientes": [
+            "2 kg de amoras frescas ou congeladas",
+            "1 kg de açúcar",
+            "3 L de água filtrada",
+            "1 sachê de fermento de vinho tinto",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Amasse as amoras no pote de boca larga sanitizado.",
+            "Dissolva o açúcar em 1 L de água morna, junte o resto da água e despeje sobre a fruta.",
+            "Abaixo de 28 °C, junte enzima, nutriente e fermento e cubra com pano.",
+            "Mexa duas vezes por dia por 5 dias e coe na peneira apertando bem.",
+            "Passe para o garrafão com airlock e fermente até as bolhas pararem.",
+            "Trasfegue, descanse 3 meses e engarrafe."
+          ],
+          "dica": "Amora congelada solta ainda mais cor e suco, porque o gelo rompe a fruta."
+        },
+        {
+          "n": 33,
+          "nome": "Vinho de Goiaba",
+          "icone": "🍐",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 3 meses de descanso",
+          "ingredientes": [
+            "2 kg de goiabas vermelhas maduras",
+            "1 kg de açúcar",
+            "Água filtrada até completar 4,5 L",
+            "Suco de 1 limão",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (recomendada)"
+          ],
+          "passos": [
+            "Corte as goiabas, bata com 1,5 L de água e coe na peneira apertando bem.",
+            "Dissolva o açúcar em 1 L de água morna e misture ao suco com o limão.",
+            "Passe para o garrafão, complete até 4,5 L e espere ficar abaixo de 28 °C.",
+            "Junte enzima, nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem e trasfegue duas vezes, com 1 mês de intervalo.",
+            "Descanse 3 meses e engarrafe."
+          ],
+          "dica": "Goiaba tem muita pectina: sem a enzima o vinho fica turvo, mas continua bom."
+        },
+        {
+          "n": 34,
+          "nome": "Vinho de Pitanga",
+          "icone": "🍒",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "1,5 kg de pitangas maduras (ou 1 kg de polpa congelada)",
+            "1 kg de açúcar",
+            "Água filtrada até completar 4,5 L",
+            "1 xícara de chá preto forte, frio",
+            "1 sachê de fermento de vinho",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas"
+          ],
+          "passos": [
+            "Tire os caroços, bata a fruta com 1 L de água e coe na peneira.",
+            "Dissolva o açúcar em 1 L de água morna e misture ao suco com o chá preto.",
+            "Passe para o garrafão, complete até 4,5 L e espere ficar abaixo de 28 °C.",
+            "Junte nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem, trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "Use só pitangas bem vermelhas: as alaranjadas deixam um amargor resinoso."
+        },
+        {
+          "n": 35,
+          "nome": "Vinho de Banana",
+          "icone": "🍌",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "6 semanas + 3 a 6 meses de descanso",
+          "ingredientes": [
+            "2 kg de banana-nanica bem madura, com pintinhas",
+            "1 kg de açúcar (ou 900 g de açúcar + 100 g de mascavo)",
+            "4,5 L de água filtrada",
+            "Suco de 2 limões",
+            "1 xícara de chá preto forte, frio",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas"
+          ],
+          "passos": [
+            "Fatie as bananas, junte a casca de metade delas bem lavada e ferva em 4 L de água por 25 minutos.",
+            "Coe na peneira sem espremer e dissolva o açúcar no caldo ainda quente.",
+            "Esfrie tampado, passe para o garrafão com limão e chá preto e complete até 4,5 L.",
+            "Junte nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem (4 a 6 semanas) e trasfegue.",
+            "Descanse de 3 a 6 meses, trasfegando quando juntar borra, e engarrafe."
+          ],
+          "dica": "Ele começa turvo e feio, mas com paciência fica dourado e com aroma de mel."
+        },
+        {
+          "n": 36,
+          "nome": "Vinho de Pêssego",
+          "icone": "🍑",
+          "rende": "cerca de 4 litros (5 garrafas)",
+          "tempo": "5 semanas + 2 meses de descanso",
+          "ingredientes": [
+            "2,5 kg de pêssegos maduros, sem caroço",
+            "900 g de açúcar",
+            "Água filtrada até completar 4,5 L",
+            "Suco de 1 limão e 1 xícara de chá preto forte, frio",
+            "1 sachê de fermento de vinho branco",
+            "2 g de nutriente de levedura ou 15 uvas-passas picadas",
+            "1 colher (chá) de enzima péctica (opcional)"
+          ],
+          "passos": [
+            "Pique os pêssegos, bata com 1 L de água e coe na peneira apertando bem.",
+            "Dissolva o açúcar em 1 L de água morna e misture ao suco com o limão e o chá.",
+            "Passe para o garrafão, complete até 4,5 L e espere ficar abaixo de 28 °C.",
+            "Junte enzima, nutriente e fermento, chacoalhe e encaixe o airlock.",
+            "Fermente até as bolhas pararem, trasfegue, descanse 2 meses e engarrafe."
+          ],
+          "dica": "Pêssego bem maduro, daqueles que perfumam a cozinha, é o segredo deste vinho."
+        }
+      ]
+    }
+  ]
+}

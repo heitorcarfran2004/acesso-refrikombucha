@@ -1,0 +1,533 @@
+{
+  "id": "licor",
+  "titulo": "30 Licores Caseiros, com e sem Álcool",
+  "intro": "Que bom ter você aqui! Neste guia estão 30 licores feitos com ingredientes de mercado e de feira, cada um com a versão com álcool e a versão sem álcool, para ninguém ficar de fora. É só escolher o sabor, separar as garrafas e aproveitar o cheirinho bom na cozinha.",
+  "aviso": "A versão com álcool é só para maiores de 18 anos; a versão sem álcool pode ser servida para toda a família.",
+  "antes": [
+    {
+      "icone": "🧺",
+      "titulo": "O que você vai precisar",
+      "texto": "Um vidro grande com tampa para a infusão, peneira fina, coador de pano ou de papel (o de café serve), funil, panela, liquidificador para os cremosos e garrafas de vidro com tampa. Use colher e jarra bem limpas. Nada de recipiente de plástico fino para guardar licor com álcool por muito tempo."
+    },
+    {
+      "icone": "🍶",
+      "titulo": "Qual bebida usar",
+      "texto": "Cachaça branca combina com frutas brasileiras; vodka simples é neutra e boa para cremosos e frutas delicadas. O álcool de cereais 92,8° precisa ser próprio para alimentos e sempre diluído: 220 ml de álcool de cereais mais 280 ml de água filtrada equivalem a 500 ml de vodka. Nunca use álcool de farmácia ou de limpeza."
+    },
+    {
+      "icone": "🫙",
+      "titulo": "Como esterilizar as garrafas",
+      "texto": "Lave garrafas e tampas com detergente. Coloque as garrafas numa panela com água fria cobrindo tudo, leve ao fogo e deixe ferver por 10 minutos; as tampas, só 5 minutos. Retire com pegador e deixe secar de boca para baixo sobre um pano limpo. Encha só quando estiverem bem secas."
+    },
+    {
+      "icone": "⏳",
+      "titulo": "Maturação: o segredo é a paciência",
+      "texto": "Nos licores de fruta, a bebida primeiro pega o sabor da fruta (infusão) e depois descansa com a calda. Guarde o vidro em lugar escuro e fresco e dê uma chacoalhada por dia. Os cremosos ficam prontos em poucas horas, mas ficam bem mais gostosos no dia seguinte, depois de uma noite na geladeira."
+    },
+    {
+      "icone": "❄️",
+      "titulo": "Validade e como guardar",
+      "texto": "De fruta com álcool: até 1 ano, bem fechado, longe da luz. Cremoso com álcool: geladeira, até 2 meses. Sem álcool: sempre na geladeira; os de fruta duram de 5 a 15 dias e os cremosos de 3 a 5 dias. Cheiro azedo, bolor, bolhas ou nata que não volta ao agitar: jogue fora."
+    },
+    {
+      "icone": "🎁",
+      "titulo": "Como dar de presente",
+      "texto": "Garrafinhas de 250 ml são perfeitas. Cole uma etiqueta com o sabor, a data em que fez, se tem ou não álcool e a validade. Um laço de juta ou fita de cetim e um raminho de canela amarrado deixam tudo charmoso. Se for sem álcool ou cremoso, avise: vai direto para a geladeira."
+    }
+  ],
+  "secoes": [
+    {
+      "nome": "Licores de fruta",
+      "icone": "🍓",
+      "receitas": [
+        {
+          "n": 1,
+          "nome": "Licor de Jabuticaba",
+          "icone": "🫐",
+          "rende": "1,2 litro",
+          "tempo": "30 min + 20 dias descansando",
+          "ingredientes": ["1 kg de jabuticabas maduras", "500 ml de cachaça branca", "500 g de açúcar", "300 ml de água", "2 cravos-da-índia (opcional)"],
+          "passos": [
+            "Lave as jabuticabas, tire os cabinhos e aperte cada uma com os dedos só para rachar a casca.",
+            "Coloque no vidro esterilizado, cubra com a cachaça e os cravos, tampe e deixe 15 dias no escuro, chacoalhando todo dia.",
+            "Coe num pano limpo, espremendo bem a polpa.",
+            "Ferva a água com o açúcar por 5 minutos, espere esfriar e misture à cachaça coada.",
+            "Engarrafe e deixe descansar mais 5 dias antes de servir."
+          ],
+          "semAlcool": "Ferva as jabuticabas amassadas com 700 ml de água por 10 minutos, coe e volte ao fogo com 400 g de açúcar por mais 10 minutos, até virar um xarope. Guarde na geladeira por até 15 dias.",
+          "dica": "Escolha as jabuticabas mais escuras e molinhas, que são as mais doces."
+        },
+        {
+          "n": 2,
+          "nome": "Licor de Maracujá",
+          "icone": "💛",
+          "rende": "1 litro",
+          "tempo": "20 min + 10 dias descansando",
+          "ingredientes": ["Polpa de 4 maracujás azedos, com sementes", "500 ml de cachaça ou vodka", "400 g de açúcar", "300 ml de água"],
+          "passos": [
+            "Misture a polpa com a bebida no vidro, tampe e deixe 7 dias no escuro, chacoalhando todo dia.",
+            "Coe primeiro na peneira e depois no coador de papel, para ficar limpinho.",
+            "Ferva a água com o açúcar por 5 minutos e deixe esfriar.",
+            "Misture a calda fria com a bebida coada, engarrafe e espere mais 3 dias."
+          ],
+          "semAlcool": "Bata a polpa no pulsar com 300 ml de água, coe e leve ao fogo com 400 g de açúcar por 10 minutos, até virar xarope. Na geladeira, dura até 10 dias.",
+          "dica": "Sirva bem gelado, em copinho pequeno, com uma pedra de gelo."
+        },
+        {
+          "n": 3,
+          "nome": "Limoncello Caseiro",
+          "icone": "🍋",
+          "rende": "1,5 litro",
+          "tempo": "30 min + 10 dias descansando",
+          "ingredientes": ["Cascas de 8 limões-sicilianos (só a parte amarela)", "500 ml de álcool de cereais próprio para alimentos", "750 ml de água", "500 g de açúcar"],
+          "passos": [
+            "Tire as cascas com descascador de legumes, sem a parte branca, que amarga.",
+            "Coloque as cascas no vidro com o álcool, tampe e deixe 7 dias no escuro. O álcool vai ficar amarelinho.",
+            "Ferva a água com o açúcar por 5 minutos e deixe esfriar por completo.",
+            "Coe o álcool, misture à calda fria, engarrafe e espere mais 3 dias. Sirva gelado."
+          ],
+          "semAlcool": "Ferva 750 ml de água com 400 g de açúcar, desligue, junte as cascas e deixe tampado na geladeira por 24 horas. Coe e acrescente o suco de 2 limões. Dura até 10 dias na geladeira.",
+          "dica": "Com limão-taiti também dá certo; o sabor fica mais verde e menos perfumado."
+        },
+        {
+          "n": 4,
+          "nome": "Licor de Morango",
+          "icone": "🍓",
+          "rende": "1 litro",
+          "tempo": "20 min + 10 dias descansando",
+          "ingredientes": ["500 g de morangos", "500 ml de vodka", "300 g de açúcar", "200 ml de água", "1 colher (chá) de suco de limão"],
+          "passos": [
+            "Lave os morangos, tire as folhinhas e corte cada um em quatro.",
+            "Coloque no vidro com a vodka e deixe 7 dias no escuro. O morango perde a cor, é normal.",
+            "Coe sem espremer demais, para o licor ficar limpo.",
+            "Faça a calda com a água e o açúcar, deixe esfriar, junte o limão e misture à vodka. Engarrafe e espere 3 dias."
+          ],
+          "semAlcool": "Cozinhe os morangos com 300 ml de água e 300 g de açúcar por 15 minutos, coe e junte o limão. Fica um xarope rosado que dura até 10 dias na geladeira.",
+          "dica": "Os morangos que sobram da infusão ficam ótimos sobre sorvete, só para os adultos."
+        },
+        {
+          "n": 5,
+          "nome": "Licor de Amora",
+          "icone": "🍇",
+          "rende": "1 litro",
+          "tempo": "20 min + 15 dias descansando",
+          "ingredientes": ["500 g de amoras frescas ou congeladas", "500 ml de cachaça ou vodka", "350 g de açúcar", "250 ml de água", "1 pau de canela pequeno (opcional)"],
+          "passos": [
+            "Coloque as amoras no vidro e amasse de leve com um garfo.",
+            "Cubra com a bebida e a canela, tampe e deixe 10 dias no escuro, chacoalhando todo dia.",
+            "Coe num pano limpo, espremendo bem.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere mais 5 dias."
+          ],
+          "semAlcool": "Ferva as amoras com 400 ml de água por 10 minutos, coe e volte ao fogo com 350 g de açúcar até engrossar um pouco. Na geladeira, dura até 10 dias.",
+          "dica": "Amora mancha: use avental e um pano escuro na hora de coar."
+        },
+        {
+          "n": 6,
+          "nome": "Licor de Pêssego",
+          "icone": "🍑",
+          "rende": "1 litro",
+          "tempo": "25 min + 15 dias descansando",
+          "ingredientes": ["4 pêssegos maduros (ou 1 lata de pêssego em calda, escorrido)", "500 ml de vodka", "300 g de açúcar", "250 ml de água", "1 colher (chá) de essência de baunilha (opcional)"],
+          "passos": [
+            "Corte os pêssegos em cubos, com casca e sem caroço.",
+            "Coloque no vidro com a vodka, tampe e deixe 10 dias no escuro.",
+            "Coe na peneira e depois no coador de papel.",
+            "Faça a calda, deixe esfriar, misture com a vodka e a baunilha. Engarrafe e espere 5 dias."
+          ],
+          "semAlcool": "Bata os pêssegos com 300 ml de água, coe e leve ao fogo com 250 g de açúcar por 10 minutos; junte a baunilha no fim. Na geladeira, dura até 7 dias.",
+          "dica": "Se usar pêssego em lata, troque metade da água pela calda da lata e use só 200 g de açúcar."
+        },
+        {
+          "n": 7,
+          "nome": "Licor de Abacaxi com Hortelã",
+          "icone": "🍍",
+          "rende": "1,2 litro",
+          "tempo": "25 min + 12 dias descansando",
+          "ingredientes": ["1/2 abacaxi pérola maduro em cubos", "10 folhas de hortelã", "500 ml de cachaça", "350 g de açúcar", "300 ml de água"],
+          "passos": [
+            "Coloque os cubos de abacaxi no vidro e cubra com a cachaça.",
+            "Deixe 8 dias no escuro; nos 2 últimos dias, junte as folhas de hortelã.",
+            "Coe, apertando bem os pedaços.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere mais 4 dias."
+          ],
+          "semAlcool": "Bata o abacaxi com 400 ml de água, coe e ferva com 300 g de açúcar por 15 minutos. Desligue, junte a hortelã, abafe por 10 minutos e coe. Na geladeira, até 7 dias.",
+          "dica": "A hortelã entra só no fim porque, se ficar muito tempo, amarga."
+        },
+        {
+          "n": 8,
+          "nome": "Licor de Tangerina",
+          "icone": "🍊",
+          "rende": "1 litro",
+          "tempo": "30 min + 15 dias descansando",
+          "ingredientes": ["Cascas de 6 tangerinas ponkan ou murcote, sem a parte branca", "Suco de 3 tangerinas, coado", "500 ml de vodka ou cachaça", "350 g de açúcar", "200 ml de água"],
+          "passos": [
+            "Coloque as cascas no vidro com a bebida e deixe 10 dias no escuro.",
+            "Coe e descarte as cascas.",
+            "Ferva a água com o açúcar por 5 minutos, deixe esfriar e junte o suco.",
+            "Misture tudo, engarrafe e espere mais 5 dias."
+          ],
+          "semAlcool": "Ferva as cascas em 400 ml de água por 5 minutos e deixe abafado por 30 minutos. Coe, junte 300 g de açúcar, cozinhe por 8 minutos, espere esfriar e acrescente o suco. Na geladeira, até 7 dias.",
+          "dica": "Faça em junho, na safra da tangerina, e ele fica pronto a tempo para as festas de fim de ano."
+        },
+        {
+          "n": 9,
+          "nome": "Licor de Figo",
+          "icone": "🟣",
+          "rende": "1 litro",
+          "tempo": "20 min + 20 dias descansando",
+          "ingredientes": ["8 figos frescos maduros (ou 150 g de figo seco)", "500 ml de cachaça ou vodka", "300 g de açúcar mascavo", "250 ml de água", "1 pau de canela"],
+          "passos": [
+            "Corte os figos em quatro e coloque no vidro com a bebida e a canela.",
+            "Tampe e deixe 15 dias no escuro, chacoalhando de vez em quando.",
+            "Coe num pano limpo, espremendo bem.",
+            "Ferva a água com o açúcar mascavo por 5 minutos, deixe esfriar, misture, engarrafe e espere 5 dias."
+          ],
+          "semAlcool": "Cozinhe os figos picados com 500 ml de água, a canela e o açúcar mascavo por 20 minutos e coe espremendo. Na geladeira, dura até 10 dias.",
+          "dica": "Com figo seco o licor fica cor de caramelo e com sabor mais forte."
+        },
+        {
+          "n": 10,
+          "nome": "Licor de Goiaba",
+          "icone": "🍈",
+          "rende": "1 litro",
+          "tempo": "25 min + 15 dias descansando",
+          "ingredientes": ["4 goiabas vermelhas maduras", "500 ml de cachaça", "400 g de açúcar", "300 ml de água", "2 cravos-da-índia"],
+          "passos": [
+            "Corte as goiabas em pedaços, com casca e sementes.",
+            "Coloque no vidro com a cachaça e os cravos e deixe 10 dias no escuro.",
+            "Coe no pano e depois no coador de papel, pois a goiaba deixa o licor turvo.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere 5 dias."
+          ],
+          "semAlcool": "Bata as goiabas com 500 ml de água, coe bem e leve ao fogo com 350 g de açúcar e os cravos por 15 minutos. Na geladeira, até 7 dias.",
+          "dica": "Goiaba bem madurinha, quase mole, dá mais perfume ao licor."
+        },
+        {
+          "n": 11,
+          "nome": "Licor de Banana com Canela",
+          "icone": "🍌",
+          "rende": "1 litro",
+          "tempo": "20 min + 10 dias descansando",
+          "ingredientes": ["4 bananas-nanicas bem maduras, com pintinhas", "500 ml de cachaça", "300 g de açúcar mascavo", "300 ml de água", "1 pau de canela", "3 cravos-da-índia"],
+          "passos": [
+            "Corte as bananas em rodelas e coloque no vidro com a cachaça, a canela e os cravos.",
+            "Tampe e deixe 7 dias no escuro.",
+            "Coe no pano, sem apertar demais.",
+            "Ferva a água com o açúcar mascavo por 5 minutos, deixe esfriar, misture, engarrafe e espere 3 dias."
+          ],
+          "semAlcool": "Derreta o açúcar mascavo com a água, junte as bananas amassadas, a canela e os cravos e cozinhe por 15 minutos. Coe e guarde na geladeira por até 7 dias.",
+          "dica": "Banana bem passada, daquelas que ninguém quer comer, é a melhor para licor."
+        },
+        {
+          "n": 12,
+          "nome": "Licor de Açaí",
+          "icone": "💜",
+          "rende": "900 ml",
+          "tempo": "15 min + 5 dias descansando",
+          "ingredientes": ["400 g de polpa de açaí pura, sem açúcar, descongelada", "400 ml de vodka", "300 g de açúcar", "200 ml de água", "1 colher (sopa) de suco de limão"],
+          "passos": [
+            "Misture a polpa com a vodka num vidro, tampe e deixe 5 dias na geladeira, chacoalhando todo dia.",
+            "Ferva a água com o açúcar por 5 minutos e deixe esfriar.",
+            "Coe o açaí num pano e misture com a calda e o limão.",
+            "Engarrafe e guarde na geladeira por até 3 meses."
+          ],
+          "semAlcool": "Leve a polpa ao fogo com 200 ml de água e 300 g de açúcar por 10 minutos, mexendo sempre. Coe, junte o limão e guarde na geladeira por até 5 dias.",
+          "dica": "O açaí assenta no fundo da garrafa: agite bem antes de servir."
+        },
+        {
+          "n": 13,
+          "nome": "Licor de Gengibre com Limão",
+          "icone": "🫚",
+          "rende": "1 litro",
+          "tempo": "20 min + 7 dias descansando",
+          "ingredientes": ["100 g de gengibre fresco em rodelas finas", "Cascas de 2 limões-taiti, sem a parte branca", "500 ml de cachaça", "400 g de açúcar", "300 ml de água"],
+          "passos": [
+            "Coloque o gengibre e as cascas de limão no vidro com a cachaça.",
+            "Tampe e deixe 5 dias no escuro.",
+            "Coe e descarte o gengibre e as cascas.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere 2 dias."
+          ],
+          "semAlcool": "Ferva o gengibre e as cascas em 500 ml de água por 10 minutos, junte o açúcar e cozinhe mais 10 minutos. Coe e guarde na geladeira por até 15 dias.",
+          "dica": "Gosta mais ardidinho? Deixe o gengibre de molho uns dias a mais."
+        },
+        {
+          "n": 14,
+          "nome": "Licor de Menta",
+          "icone": "🌿",
+          "rende": "1 litro",
+          "tempo": "20 min + 5 dias descansando",
+          "ingredientes": ["1 maço grande de hortelã (cerca de 40 g de folhas)", "500 ml de vodka", "400 g de açúcar", "300 ml de água", "2 gotas de corante alimentício verde (opcional)"],
+          "passos": [
+            "Lave e seque bem as folhas e amasse de leve dentro do vidro.",
+            "Cubra com a vodka e deixe só 3 dias no escuro; mais que isso amarga.",
+            "Coe e descarte as folhas.",
+            "Faça a calda, deixe esfriar, misture com a vodka e o corante, engarrafe e espere 2 dias."
+          ],
+          "semAlcool": "Ferva a água com o açúcar, desligue, junte as folhas, abafe por 20 minutos e coe. Na geladeira, dura até 10 dias e fica ótimo misturado em água com gás.",
+          "dica": "Um fio sobre sorvete de chocolate vira sobremesa de restaurante."
+        },
+        {
+          "n": 15,
+          "nome": "Licor de Canela",
+          "icone": "🪵",
+          "rende": "1 litro",
+          "tempo": "15 min + 10 dias descansando",
+          "ingredientes": ["4 paus de canela", "4 cravos-da-índia", "Casca de 1 laranja (só a parte laranja)", "500 ml de cachaça", "350 g de açúcar", "300 ml de água"],
+          "passos": [
+            "Coloque a canela, os cravos e a casca de laranja no vidro com a cachaça.",
+            "Tampe e deixe 7 dias no escuro.",
+            "Coe e descarte as especiarias.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere 3 dias."
+          ],
+          "semAlcool": "Ferva a canela, os cravos e a casca em 400 ml de água por 10 minutos e deixe abafado por 1 hora. Coe, junte o açúcar e cozinhe mais 10 minutos. Na geladeira, até 20 dias.",
+          "dica": "Coloque um pau de canela inteiro dentro da garrafa na hora de dar de presente."
+        },
+        {
+          "n": 16,
+          "nome": "Licor de Pitanga",
+          "icone": "🍒",
+          "rende": "1 litro",
+          "tempo": "30 min + 15 dias descansando",
+          "ingredientes": ["500 g de pitangas maduras, sem caroço", "500 ml de cachaça", "400 g de açúcar", "250 ml de água"],
+          "passos": [
+            "Lave as pitangas e tire os caroços com a ponta de uma faquinha.",
+            "Coloque no vidro com a cachaça e deixe 10 dias no escuro.",
+            "Coe num pano, espremendo bem.",
+            "Faça a calda, deixe esfriar, misture, engarrafe e espere 5 dias."
+          ],
+          "semAlcool": "Cozinhe as pitangas com 400 ml de água por 10 minutos, coe, junte o açúcar e cozinhe mais 10 minutos. Na geladeira, até 7 dias.",
+          "dica": "Tirar o caroço dá trabalho, mas evita aquele gostinho amargo."
+        }
+      ]
+    },
+    {
+      "nome": "Licores cremosos",
+      "icone": "🍫",
+      "receitas": [
+        {
+          "n": 17,
+          "nome": "Licor de Doce de Leite",
+          "icone": "🍮",
+          "rende": "900 ml",
+          "tempo": "15 min + 12 h na geladeira",
+          "ingredientes": ["400 g de doce de leite pastoso", "1 caixinha (200 g) de creme de leite", "300 ml de leite integral", "200 ml de cachaça ou vodka", "1 pitada de canela em pó (opcional)"],
+          "passos": [
+            "Bata o doce de leite, o creme de leite e o leite no liquidificador por 2 minutos.",
+            "Junte a bebida e a canela e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe com o funil e leve à geladeira por pelo menos 12 horas.",
+            "Agite bem antes de servir."
+          ],
+          "semAlcool": "Troque a bebida por mais 200 ml de leite e 1 colher (chá) de essência de baunilha. Guarde na geladeira e consuma em até 5 dias.",
+          "dica": "Cachaça envelhecida em madeira combina demais com doce de leite."
+        },
+        {
+          "n": 18,
+          "nome": "Licor de Chocolate",
+          "icone": "🍫",
+          "rende": "1 litro",
+          "tempo": "20 min + 12 h na geladeira",
+          "ingredientes": ["1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "300 ml de leite integral", "4 colheres (sopa) de chocolate em pó 50%", "200 ml de vodka"],
+          "passos": [
+            "Amorne o leite sem ferver e dissolva nele o chocolate em pó. Deixe esfriar.",
+            "Bata no liquidificador com o leite condensado e o creme de leite por 2 minutos.",
+            "Junte a vodka e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Não use a vodka e acrescente mais 150 ml de leite. Guarde na geladeira por até 5 dias.",
+          "dica": "Para um toque especial, bata junto 1 colher (chá) de café solúvel."
+        },
+        {
+          "n": 19,
+          "nome": "Licor de Café",
+          "icone": "☕",
+          "rende": "1 litro",
+          "tempo": "20 min + 12 h na geladeira",
+          "ingredientes": ["1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de café coado forte, frio", "100 ml de leite integral", "200 ml de vodka ou cachaça", "1 colher (chá) de essência de baunilha"],
+          "passos": [
+            "Passe o café bem forte e espere esfriar por completo.",
+            "Bata o café, o leite condensado, o creme de leite, o leite e a baunilha por 2 minutos.",
+            "Junte a bebida e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Troque a bebida por mais 150 ml de leite e faça o café um pouco mais forte. Na geladeira, até 5 dias. Lembre que leva café na hora de oferecer às crianças.",
+          "dica": "Café de coador de pano dá um sabor mais encorpado."
+        },
+        {
+          "n": 20,
+          "nome": "Licor de Coco",
+          "icone": "🥥",
+          "rende": "1 litro",
+          "tempo": "20 min + 12 h na geladeira",
+          "ingredientes": ["1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de leite de coco", "50 g de coco ralado fino", "200 ml de cachaça ou vodka"],
+          "passos": [
+            "Bata o leite de coco com o coco ralado por 2 minutos e coe num pano, apertando bem.",
+            "Volte ao liquidificador com o leite condensado e o creme de leite e bata por 1 minuto.",
+            "Junte a bebida e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Troque a bebida por 150 ml de leite integral. Guarde na geladeira por até 4 dias.",
+          "dica": "Sirva com uma pitada de coco queimado por cima do copinho."
+        },
+        {
+          "n": 21,
+          "nome": "Licor de Leite (Leite Condensado)",
+          "icone": "🥛",
+          "rende": "900 ml",
+          "tempo": "10 min + 12 h na geladeira",
+          "ingredientes": ["1 lata (395 g) de leite condensado", "1 lata (a mesma lata como medida) de leite integral", "1 caixinha (200 g) de creme de leite", "1 colher (chá) de essência de baunilha", "1/2 lata de vodka (ou 80 ml de álcool de cereais próprio para alimentos + 100 ml de água)"],
+          "passos": [
+            "Bata o leite condensado, o leite, o creme de leite e a baunilha por 2 minutos.",
+            "Junte a bebida e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas.",
+            "Agite antes de servir."
+          ],
+          "semAlcool": "Não use a bebida e acrescente mais meia lata de leite. Guarde na geladeira por até 5 dias.",
+          "dica": "É o clássico das festas: garrafa transparente e laço vermelho ficam lindos."
+        },
+        {
+          "n": 22,
+          "nome": "Licor de Cacau",
+          "icone": "🟤",
+          "rende": "900 ml",
+          "tempo": "20 min + 7 dias de infusão",
+          "ingredientes": ["60 g de nibs de cacau", "250 ml de vodka", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de leite integral"],
+          "passos": [
+            "Coloque os nibs no vidro com a vodka, tampe e deixe 7 dias no escuro.",
+            "Coe no coador de papel; a vodka fica marrom e cheirosa.",
+            "Bata o leite condensado, o creme de leite e o leite por 2 minutos.",
+            "Junte a vodka de cacau, bata 30 segundos e leve à geladeira por 12 horas."
+          ],
+          "semAlcool": "Ferva os nibs em 250 ml de leite por 5 minutos, abafe por 30 minutos, coe e use esse leite no lugar da vodka. Na geladeira, até 5 dias.",
+          "dica": "Nibs de cacau são vendidos em lojas de produtos naturais e empórios."
+        },
+        {
+          "n": 23,
+          "nome": "Licor de Amendoim",
+          "icone": "🥜",
+          "rende": "1 litro",
+          "tempo": "20 min + 12 h na geladeira",
+          "ingredientes": ["100 g de amendoim torrado sem pele (ou 4 paçocas de rolha)", "300 ml de leite integral", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de cachaça"],
+          "passos": [
+            "Bata o amendoim com o leite até ficar bem lisinho e passe na peneira fina.",
+            "Volte ao liquidificador com o leite condensado e o creme de leite e bata por 1 minuto.",
+            "Junte a cachaça e bata mais 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Troque a cachaça por mais 150 ml de leite. Guarde na geladeira por até 4 dias.",
+          "dica": "É a cara da festa junina: sirva em copinho com paçoca esfarelada por cima."
+        },
+        {
+          "n": 24,
+          "nome": "Licor de Nozes",
+          "icone": "🌰",
+          "rende": "900 ml",
+          "tempo": "25 min + 24 h na geladeira",
+          "ingredientes": ["100 g de nozes", "300 ml de leite integral", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de vodka", "1 pitada de noz-moscada"],
+          "passos": [
+            "Toste as nozes numa frigideira seca por 3 minutos, mexendo sempre.",
+            "Bata as nozes com o leite até ficar liso e coe num pano.",
+            "Volte ao liquidificador com o leite condensado, o creme de leite e a noz-moscada e bata por 1 minuto.",
+            "Junte a vodka, bata 30 segundos, engarrafe e deixe 24 horas na geladeira."
+          ],
+          "semAlcool": "Troque a vodka por mais 150 ml de leite. Guarde na geladeira por até 4 dias.",
+          "dica": "Tostar as nozes antes é o que deixa o licor com cheirinho de Natal."
+        },
+        {
+          "n": 25,
+          "nome": "Licor de Baunilha",
+          "icone": "🍦",
+          "rende": "900 ml",
+          "tempo": "15 min + 5 dias de infusão",
+          "ingredientes": ["1 fava de baunilha (ou 2 colheres de chá de extrato de baunilha)", "200 ml de vodka", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "250 ml de leite integral"],
+          "passos": [
+            "Abra a fava ao meio no comprido e raspe as sementinhas com a ponta da faca.",
+            "Coloque a fava e as sementes na vodka e deixe 5 dias no escuro. Se usar extrato, pule esta etapa.",
+            "Bata o leite condensado, o creme de leite e o leite por 2 minutos.",
+            "Junte a vodka coada (ou a vodka com o extrato), bata 30 segundos e leve à geladeira por 12 horas."
+          ],
+          "semAlcool": "Aqueça 450 ml de leite com a fava aberta por 5 minutos, sem ferver, abafe por 30 minutos, coe e bata com o leite condensado e o creme de leite. Na geladeira, até 5 dias.",
+          "dica": "A fava usada, depois de seca, pode ir para o pote de açúcar e perfuma tudo."
+        },
+        {
+          "n": 26,
+          "nome": "Licor de Cupuaçu",
+          "icone": "🤎",
+          "rende": "1 litro",
+          "tempo": "15 min + 12 h na geladeira",
+          "ingredientes": ["300 g de polpa de cupuaçu descongelada", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "100 ml de leite integral", "200 ml de cachaça"],
+          "passos": [
+            "Bata a polpa com o leite condensado por 2 minutos.",
+            "Junte o creme de leite e o leite e bata mais 1 minuto.",
+            "Acrescente a cachaça e bata 30 segundos, na velocidade baixa. Coe se quiser bem liso.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Não use a cachaça e acrescente mais 150 ml de leite. Por levar polpa de fruta, consuma em até 3 dias, sempre na geladeira.",
+          "dica": "Cupuaçu tem perfume forte: sirva em copinhos pequenos e bem gelado."
+        },
+        {
+          "n": 27,
+          "nome": "Licor Cremoso de Maracujá",
+          "icone": "🌼",
+          "rende": "1 litro",
+          "tempo": "20 min + 12 h na geladeira",
+          "ingredientes": ["200 ml de suco puro de maracujá, coado (cerca de 3 maracujás)", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "100 ml de leite integral", "200 ml de vodka"],
+          "passos": [
+            "Bata a polpa no pulsar, sem quebrar as sementes, e coe para tirar o suco puro.",
+            "Bata o leite condensado, o creme de leite e o leite por 1 minuto.",
+            "Com o liquidificador ligado, junte o suco aos poucos e depois a vodka.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Não use a vodka e acrescente mais 100 ml de leite. Na geladeira, consuma em até 3 dias.",
+          "dica": "Semente batida amarga o licor, por isso use só o pulsar."
+        },
+        {
+          "n": 28,
+          "nome": "Licor Cremoso de Morango",
+          "icone": "🩷",
+          "rende": "1 litro",
+          "tempo": "15 min + 12 h na geladeira",
+          "ingredientes": ["250 g de morangos sem as folhinhas", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "150 ml de leite integral", "200 ml de vodka"],
+          "passos": [
+            "Bata os morangos com o leite até virar um creme e passe na peneira para tirar as sementinhas.",
+            "Volte ao liquidificador com o leite condensado e o creme de leite e bata por 1 minuto.",
+            "Junte a vodka e bata 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Não use a vodka e acrescente mais 150 ml de leite. Na geladeira, consuma em até 3 dias.",
+          "dica": "Fica cor-de-rosa clarinho, lindo para chá de bebê e aniversário."
+        },
+        {
+          "n": 29,
+          "nome": "Licor Cremoso de Limão",
+          "icone": "💚",
+          "rende": "1 litro",
+          "tempo": "15 min + 12 h na geladeira",
+          "ingredientes": ["Raspas de 2 limões-taiti (só a parte verde)", "Suco de 2 limões (cerca de 80 ml)", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de leite integral", "200 ml de vodka"],
+          "passos": [
+            "Bata o leite condensado, o creme de leite, o leite e as raspas por 1 minuto.",
+            "Com o liquidificador ligado, junte o suco de limão em fio; o creme vai engrossar um pouco.",
+            "Acrescente a vodka e bata mais 30 segundos, na velocidade baixa.",
+            "Coe para tirar as raspas, engarrafe e leve à geladeira por 12 horas."
+          ],
+          "semAlcool": "Não use a vodka e acrescente mais 150 ml de leite. Guarde na geladeira por até 4 dias.",
+          "dica": "Lembra uma mousse de limão em versão de copinho."
+        },
+        {
+          "n": 30,
+          "nome": "Licor de Leite em Pó",
+          "icone": "🍼",
+          "rende": "1 litro",
+          "tempo": "10 min + 12 h na geladeira",
+          "ingredientes": ["1 xícara (chá) de leite em pó (cerca de 100 g)", "400 ml de leite integral", "1 lata (395 g) de leite condensado", "1 caixinha (200 g) de creme de leite", "200 ml de vodka"],
+          "passos": [
+            "Bata o leite em pó com o leite até dissolver bem, sem pelotas.",
+            "Junte o leite condensado e o creme de leite e bata por 1 minuto.",
+            "Acrescente a vodka e bata 30 segundos, na velocidade baixa.",
+            "Engarrafe e leve à geladeira por pelo menos 12 horas."
+          ],
+          "semAlcool": "Não use a vodka e acrescente mais 150 ml de leite. Guarde na geladeira por até 5 dias.",
+          "dica": "Polvilhe leite em pó por cima na hora de servir: faz sucesso com todo mundo."
+        }
+      ]
+    }
+  ]
+}
