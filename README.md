@@ -1,11 +1,13 @@
 # +100 Receitas de Refrigerante Natural de Kombucha — área de acesso (app de membros)
 
-Entrega do guia (+100 receitas) e dos 3 bônus do Plano Completo (Clones dos Refris de Marca, Refri Instantâneo, Base do Zero).
+Desde 10/12/2026 no modelo único (`apps/membros-base`). O app antigo ficou em `classico.html`.
 
     node servidor.cjs   # http://localhost:4281
+    node apps/membros-base/montar.cjs apps/acesso-refrikombucha   # depois de mexer no config.js
+    npx vercel deploy --prod --yes --scope heitors-projects-19283164   # dentro da pasta
 
-- Arquivos e catálogo gerados por `scripts/refrikombucha-app-arquivos.cjs` (repo de trabalho "Visual St - Claude"): páginas webp (860 px), capas, ícones, PDFs e `dados.js`. Material em `Downloads/Kombucha/entregável/`.
-- Login: qualquer e-mail válido entra (não consulta servidor).
-- O que aparece liberado vem do link do e-mail: `?l=basico` (só o guia) e `?l=completo` (guia + 3 bônus). Fica salvo no aparelho (localStorage).
-- PDF do guia: a versão leve (17,9 MB).
-- Suporte: suportedigitalht@gmail.com.
+- Login pelo e-mail da compra (função `membros` + `tracker.orders`). Links antigos `?l=basico`, `?l=completo`, `?l=alcool|licor|xarope|vinagre` seguem valendo; o localStorage antigo `rk-acessos` é lido.
+- Plano Completo (R$ 27,90) é oferta do mesmo produto da Wiapy: libera pela regra `acesso_por_valor` do `tracker.app_config` (amount >= 2790).
+- Extras (bumps) à venda no app: checkouts avulsos R$ 14,90, oferta "App 20% OFF" R$ 11,90. Loja: vinho, cerveja e chips (R$ 17,90).
+- Conta de teste: acesso@refrikombucha.com (tracker.app_config `teste:`).
+- Arquivos do guia/bônus gerados por `scripts/refrikombucha-app-arquivos.cjs`. Suporte: suportedigitalht@gmail.com.
