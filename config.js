@@ -43,7 +43,6 @@
         { p: 'Posso imprimir as receitas?', r: 'Pode. No guia tem o botão "Baixar em PDF para imprimir", com todas as receitas.' },
         { p: 'Como instalo o app no celular?', r: 'No iPhone: abra no Safari, toque em Compartilhar e "Adicionar à Tela de Início". No Android: no Chrome, toque em "Baixar app" ou em ⋮ e "Instalar app".' },
         { p: 'Como ganho o desconto de 20%?', r: 'Instale o app, abra pelo ícone e ative as notificações. O desconto aparece na hora nos materiais extras.' },
-        { p: 'Como funciona a garantia?', r: 'Você tem 7 dias a partir da compra. Se não gostar, mande uma mensagem com o assunto "Quero reembolso" que a gente devolve 100% do valor.' },
       ],
     },
     itens: [

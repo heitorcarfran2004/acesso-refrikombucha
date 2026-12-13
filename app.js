@@ -528,7 +528,6 @@
       { k: 'compra', e: '🧾', t: 'Comprei e não liberou', r: 'No Pix a liberação leva 1 ou 2 minutos. Toque abaixo para atualizar e confira se entrou com o mesmo e-mail da compra.', atualizar: true, ph: 'O que você comprou e quando? Diga o e-mail usado na compra.' },
       { k: 'pdf', e: '📄', t: 'Baixar ou imprimir', r: 'Nos materiais com PDF, o botão "Baixar em PDF" baixa o arquivo inteiro. No iPhone ele vai para o app Arquivos; no Android, para Downloads. Prefira o Wi-Fi.', ph: 'Qual material e o que acontece quando tenta baixar?' },
       { k: 'conteudo', e: S.emoji || '📖', t: S.duvida || 'Dúvida no conteúdo', r: 'Diga o nome da ' + (S.unidade || 'receita') + ' e em que etapa travou. Assim a gente responde certinho.', ph: S.exemplo || 'Conte qual parte e onde travou.' },
-      { k: 'reembolso', e: '↩️', t: 'Quero reembolso', r: 'Você tem 7 dias de garantia. Mande o pedido que a gente devolve 100% do valor.', ph: 'Se quiser, conte o motivo. Ajuda a gente a melhorar.' },
       { k: 'outro', e: '💬', t: 'Outro assunto', ph: 'Conte o que precisa.' },
     ];
   }
